@@ -1,0 +1,17 @@
+digraph "pantallaTexto"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="LR";
+  Node1 [id="Node000001",label="pantallaTexto",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Pantalla de dos líneas."];
+  Node1 -> Node2 [id="edge6_Node000001_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="lineaInferior",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__objetos.html#gaeb1e6d7f414f6598c3daaae6fadb0bef",tooltip="Fila 2 del LCD (LiquidMenu)."];
+  Node2 -> Node2 [id="edge7_Node000002_Node000002",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node3 [id="edge8_Node000001_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="lineaSuperior",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__objetos.html#ga755e007f529b41f1c9568d519c86589e",tooltip="Fila 1 del LCD (LiquidMenu)."];
+  Node3 -> Node3 [id="edge9_Node000003_Node000003",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node1 [id="edge10_Node000001_Node000001",color="steelblue1",style="solid",tooltip=" "];
+}
