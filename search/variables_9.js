@@ -1,0 +1,24 @@
+var searchData=
+[
+  ['parpadeoactivo_0',['parpadeoActivo',['../group__actuadores.html#gaf23bf62893572bcffdfd635ddc902515',1,'confort_termicoFinal.ino']]],
+  ['perfil_1',['perfil',['../struct_usuario.html#a9ed29b53ce2ce96c221d8a160e6318c3',1,'Usuario']]],
+  ['pin_5fbuzzer_2',['PIN_BUZZER',['../group__config.html#ga1fff7633dc39404cb08cd14aca3fd183',1,'confort_termicoFinal.ino']]],
+  ['pin_5fdht11_3',['PIN_DHT11',['../group__config.html#gac301404348b796d761fba65802fcb32e',1,'confort_termicoFinal.ino']]],
+  ['pin_5fhall_4',['PIN_HALL',['../group__config.html#gafe4128cb9deeb9dba3010edc85658de2',1,'confort_termicoFinal.ino']]],
+  ['pin_5fldr_5',['PIN_LDR',['../group__config.html#ga82329b40568998edd846dee53fb60618',1,'confort_termicoFinal.ino']]],
+  ['pin_5flm35_6',['PIN_LM35',['../group__config.html#ga168c230fd7fb4b595d05aee494aa28a0',1,'confort_termicoFinal.ino']]],
+  ['pin_5frele_7',['PIN_RELE',['../group__config.html#ga2e0598adaa629f8988ed34d52cea7231',1,'confort_termicoFinal.ino']]],
+  ['pin_5frfid_5frst_8',['PIN_RFID_RST',['../group__config.html#ga2d9646f01546e3e847b61d63e0a7777d',1,'confort_termicoFinal.ino']]],
+  ['pin_5frfid_5fsda_9',['PIN_RFID_SDA',['../group__config.html#gaa69d1558b83acb753380f9e0e561dfb4',1,'confort_termicoFinal.ino']]],
+  ['pin_5fservo_10',['PIN_SERVO',['../group__config.html#gae1e0b317f35c61409381a32ea905ba67',1,'confort_termicoFinal.ino']]],
+  ['pinescolumnas_11',['pinesColumnas',['../group__objetos.html#ga1e16f0f703870845559d2d6207c0d00b',1,'confort_termicoFinal.ino']]],
+  ['pinesfilas_12',['pinesFilas',['../group__objetos.html#gad243ec4d9e9fedf0e5b1157d35620176',1,'confort_termicoFinal.ino']]],
+  ['pmv_13',['pmv',['../group__sensores.html#gaff381a7259773b6beefe13660426e997',1,'confort_termicoFinal.ino']]],
+  ['pmvalto_14',['pmvAlto',['../struct_usuario.html#a4c2498347c1797e74433b762760bb774',1,'Usuario']]],
+  ['pmvbajo_15',['pmvBajo',['../struct_usuario.html#aeb666b1f3cac924ca4a67c5b8ad5f1b5',1,'Usuario']]],
+  ['posicionservo_16',['posicionServo',['../group__actuadores.html#ga825ccd35dfe8cf0bf3ca2292ef696629',1,'confort_termicoFinal.ino']]],
+  ['pruebareleactiva_17',['pruebaReleActiva',['../group__tareas.html#ga8908a3e205883318bbd131a6cbbf91f1',1,'confort_termicoFinal.ino']]],
+  ['puertaabiertafiltrada_18',['puertaAbiertaFiltrada',['../group__tareas.html#ga73a914bff8e1ac2c65b225bb3fe38f94',1,'confort_termicoFinal.ino']]],
+  ['puertacandidata_19',['puertaCandidata',['../group__tareas.html#ga3da628fb519c34f716a29d298f947461',1,'confort_termicoFinal.ino']]],
+  ['puertaseabrio_20',['puertaSeAbrio',['../group__tareas.html#ga70aaf239edcb1d592f22b95d81d84c0d',1,'confort_termicoFinal.ino']]]
+];
