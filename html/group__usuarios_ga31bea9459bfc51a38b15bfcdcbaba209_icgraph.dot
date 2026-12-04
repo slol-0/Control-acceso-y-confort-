@@ -1,0 +1,37 @@
+digraph "direccionUsuario"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="direccionUsuario",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Dirección de la EEPROM donde empieza un usuario."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="atenderCambiarClave",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__acciones.html#ga940337317a1b982442ffa70429c027ff",tooltip="CAMBIAR_CLAVE: el administrador cambia la clave de un usuario."];
+  Node2 -> Node2 [id="edge2_Node000002_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 -> Node3 [id="edge3_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="loop",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__principal.html#gafe461d27b9c48d5921c00d521181f12f",tooltip="Ciclo principal, sin delay()."];
+  Node3 -> Node3 [id="edge4_Node000003_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node4 [id="edge5_Node000001_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="borrarUsuario",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__estados.html#gad67c59a56d6b9b65aba7c63eac8d579e",tooltip="Borra un usuario: corre los siguientes una posición y guarda la EEPROM."];
+  Node4 -> Node5 [id="edge6_Node000004_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="atenderBorrarUsuario",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__acciones.html#ga965005ba633812ddcde7b0909052b560",tooltip="BORRAR_USUARIO: el administrador borra un usuario."];
+  Node5 -> Node5 [id="edge7_Node000005_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 -> Node3 [id="edge8_Node000005_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 -> Node4 [id="edge9_Node000004_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node6 [id="edge10_Node000001_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="cargarUsuarios",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__usuarios.html#ga56a7a79ad27ad4eab266b3a14c7ed1c0",tooltip="Carga los usuarios de la EEPROM a la RAM (se llama en setup())."];
+  Node6 -> Node6 [id="edge11_Node000006_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 -> Node7 [id="edge12_Node000006_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="setup",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d",tooltip="Inicialización del sistema."];
+  Node7 -> Node7 [id="edge13_Node000007_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node1 [id="edge14_Node000001_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node8 [id="edge15_Node000001_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="guardarUsuarioNuevo",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__usuarios.html#ga958861cbcd50f4f33e55f03a2c26cd5e",tooltip="Agrega un usuario nuevo y lo guarda en la EEPROM."];
+  Node8 -> Node9 [id="edge16_Node000008_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 [id="Node000009",label="atenderRegistroClave",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__acciones.html#gae95aa97a2dcbc2378c2c170b0be2b551",tooltip="REGISTRO_CLAVE: pide la clave de 4 dígitos del usuario nuevo."];
+  Node9 -> Node9 [id="edge17_Node000009_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 -> Node3 [id="edge18_Node000009_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 -> Node8 [id="edge19_Node000008_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}
