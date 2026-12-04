@@ -1,0 +1,41 @@
+digraph "soltarServo"
+{
+ // INTERACTIVE_SVG=YES
+ // LATEX_PDF_SIZE
+  bgcolor="transparent";
+  edge [fontname=Helvetica,fontsize=10,labelfontname=Helvetica,labelfontsize=10];
+  node [fontname=Helvetica,fontsize=10,shape=box,height=0.2,width=0.4];
+  rankdir="RL";
+  Node1 [id="Node000001",label="soltarServo",height=0.2,width=0.4,color="gray40", fillcolor="grey60", style="filled", fontcolor="black",tooltip="Tarea asyncServo: suelta el servo (detach) después de moverlo."];
+  Node1 -> Node2 [id="edge1_Node000001_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 [id="Node000002",label="asyncServo",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__tareas.html#gacd9713151c058d4a57f6ae40c2e40025",tooltip="Soltar el servo después de moverlo (una vez)."];
+  Node2 -> Node2 [id="edge2_Node000002_Node000002",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 -> Node3 [id="edge3_Node000002_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 [id="Node000003",label="atenderTareas",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__tareas.html#gaa25e52b6e7d62baa0371457eb06f9826",tooltip="Despachador: actualiza cada AsyncTask y ejecuta las que ya se cumplieron."];
+  Node3 -> Node3 [id="edge4_Node000003_Node000003",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node3 -> Node4 [id="edge5_Node000003_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node4 [id="Node000004",label="loop",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__principal.html#gafe461d27b9c48d5921c00d521181f12f",tooltip="Ciclo principal, sin delay()."];
+  Node4 -> Node4 [id="edge6_Node000004_Node000004",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node2 -> Node5 [id="edge7_Node000002_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 [id="Node000005",label="moverServo",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__actuadores.html#gaf2b2a035c7645cd221b12409b7a81001",tooltip="Mueve el servo del clima a una posición y programa soltarlo."];
+  Node5 -> Node6 [id="edge8_Node000005_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 [id="Node000006",label="entrarAlEstado",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__estados.html#gaa245deec6a8dc3924cf2d6b6378fb3bb",tooltip="Acciones que se hacen una sola vez al llegar a un estado."];
+  Node6 -> Node7 [id="edge9_Node000006_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 [id="Node000007",label="entrar",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__estados.html#ga218f0442a8fd2f3026321b6ea132ed99",tooltip="Acción de entrada común a todos los estados (la llama la máquina)."];
+  Node7 -> Node8 [id="edge10_Node000007_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 [id="Node000008",label="configurarMaquina",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__estados.html#ga6e0dfc18e75e563feef212c2bcbbe135",tooltip="Registra en maquina las transiciones y las acciones de entrada y salida."];
+  Node8 -> Node8 [id="edge11_Node000008_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node8 -> Node9 [id="edge12_Node000008_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node9 [id="Node000009",label="setup",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d",tooltip="Inicialización del sistema."];
+  Node9 -> Node9 [id="edge13_Node000009_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 -> Node7 [id="edge14_Node000007_Node000007",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node7 -> Node9 [id="edge15_Node000007_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node6 -> Node6 [id="edge16_Node000006_Node000006",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 -> Node5 [id="edge17_Node000005_Node000005",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 -> Node10 [id="edge18_Node000005_Node000010",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node10 [id="Node000010",label="salirDelEstado",height=0.2,width=0.4,color="grey40", fillcolor="white", style="filled",URL="$group__estados.html#ga930bbbcdbdbc70123576eed4a8026d95",tooltip="Acciones que deshacen lo del estado al salir de él."];
+  Node10 -> Node8 [id="edge19_Node000010_Node000008",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node10 -> Node10 [id="edge20_Node000010_Node000010",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node5 -> Node9 [id="edge21_Node000005_Node000009",dir="back",color="steelblue1",style="solid",tooltip=" "];
+  Node1 -> Node1 [id="edge22_Node000001_Node000001",dir="back",color="steelblue1",style="solid",tooltip=" "];
+}
