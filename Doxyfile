@@ -1,0 +1,109 @@
+# =============================================================================
+# Doxyfile - Informe de entrega (confort_termicoFinal.ino)
+# Proyecto: Control de acceso y confort termico (Arduino Mega 2560)
+# Arquitectura Computacional - Universidad del Cauca
+#
+# Uso: ejecutar desde ESTA carpeta (la misma del .ino):
+#        doxygen Doxyfile
+#      o abrirlo en Doxywizard con esta carpeta como "working directory".
+# Requiere: Doxygen y Graphviz (dot) para los diagramas.
+# Resultado:
+#   docs/html/index.html   -> documentacion navegable
+#   docs/rtf/refman.rtf    -> informe imprimible (se abre en Word)
+#   docs/advertencias.txt  -> lista de elementos sin documentar
+# =============================================================================
+
+#---------------------------------------------------------------------------
+# Datos del proyecto
+#---------------------------------------------------------------------------
+PROJECT_NAME           = "Control de acceso y confort termico"
+PROJECT_NUMBER         = 8.0
+PROJECT_BRIEF          = "Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Spanish
+CREATE_SUBDIRS         = NO
+TIMESTAMP              = YES
+
+#---------------------------------------------------------------------------
+# Archivos de entrada
+#---------------------------------------------------------------------------
+INPUT                  = confort_termicoFinal.ino
+FILE_PATTERNS          = *.ino
+EXTENSION_MAPPING      = ino=C++
+INPUT_ENCODING         = UTF-8
+RECURSIVE              = NO
+EXCLUDE                = docs
+
+#---------------------------------------------------------------------------
+# Que se extrae del codigo
+#---------------------------------------------------------------------------
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+JAVADOC_AUTOBRIEF      = YES
+MARKDOWN_SUPPORT       = YES
+SORT_MEMBER_DOCS       = NO
+REPEAT_BRIEF           = YES
+ALWAYS_DETAILED_SEC    = YES
+
+#---------------------------------------------------------------------------
+# Codigo fuente incluido en el informe
+#---------------------------------------------------------------------------
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = NO
+STRIP_CODE_COMMENTS    = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION    = YES
+VERBATIM_HEADERS       = YES
+
+#---------------------------------------------------------------------------
+# Salida HTML
+#---------------------------------------------------------------------------
+GENERATE_HTML          = YES
+GENERATE_TREEVIEW      = YES
+SEARCHENGINE           = YES
+
+#---------------------------------------------------------------------------
+# Salida imprimible (RTF, se abre en Word y se puede guardar como PDF)
+#---------------------------------------------------------------------------
+GENERATE_RTF           = YES
+RTF_HYPERLINKS         = YES
+COMPACT_RTF            = NO
+
+GENERATE_LATEX         = NO
+
+#---------------------------------------------------------------------------
+# Diagramas (Graphviz)
+#---------------------------------------------------------------------------
+HAVE_DOT               = YES
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+GROUP_GRAPHS           = YES
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+DOT_GRAPH_MAX_NODES    = 60
+
+#---------------------------------------------------------------------------
+# Advertencias
+# Con EXTRACT_ALL = YES Doxygen NO avisa de funciones sin documentar,
+# por eso la revision de documentacion queda en un archivo aparte.
+#---------------------------------------------------------------------------
+QUIET                  = NO
+WARNINGS               = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_IF_DOC_ERROR      = YES
+WARN_NO_PARAMDOC       = YES
+WARN_LOGFILE           = docs/advertencias.txt
+
+#---------------------------------------------------------------------------
+# Preprocesador: macros de AVR / Arduino
+#---------------------------------------------------------------------------
+ENABLE_PREPROCESSING   = YES
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = YES
+PREDEFINED             = "ISR(x)=void x(void)" \
+                         "__AVR_ATmega2560__" \
+                         "PROGMEM=" \
+                         "F(x)=x"
