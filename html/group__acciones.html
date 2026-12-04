@@ -1,0 +1,762 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Acciones de cada estado</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico<span id="projectnumber">&#160;8.0</span>
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__acciones.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Acciones de cada estado </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Funciones atender...() que <a class="el" href="group__principal.html#gafe461d27b9c48d5921c00d521181f12f" title="Ciclo principal, sin delay().">loop()</a> llama según el estado actual.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:gaf1fec0ef6d4ad9cabbfd4bea443ae0dd" id="r_gaf1fec0ef6d4ad9cabbfd4bea443ae0dd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaf1fec0ef6d4ad9cabbfd4bea443ae0dd">procesarTeclaClave</a> (char tecla, String titulo)</td></tr>
+<tr class="memdesc:gaf1fec0ef6d4ad9cabbfd4bea443ae0dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maneja una tecla mientras se escribe una clave.  <br /></td></tr>
+<tr class="memitem:ga1b76f9f8c75de7a146d6f37ef1fafd1d" id="r_ga1b76f9f8c75de7a146d6f37ef1fafd1d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga1b76f9f8c75de7a146d6f37ef1fafd1d">atenderEsperandoTarjeta</a> ()</td></tr>
+<tr class="memdesc:ga1b76f9f8c75de7a146d6f37ef1fafd1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">ESPERANDO_TARJETA: vigila la puerta y lee el RFID.  <br /></td></tr>
+<tr class="memitem:ga484bd486e325d93aa0a72bed98d33ef8" id="r_ga484bd486e325d93aa0a72bed98d33ef8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga484bd486e325d93aa0a72bed98d33ef8">atenderEsperandoClave</a> ()</td></tr>
+<tr class="memdesc:ga484bd486e325d93aa0a72bed98d33ef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">ESPERANDO_CLAVE: segundo factor de acceso.  <br /></td></tr>
+<tr class="memitem:gaf1a8eff29ffe6724b9754055c20eeb04" id="r_gaf1a8eff29ffe6724b9754055c20eeb04"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaf1a8eff29ffe6724b9754055c20eeb04">atenderRegistroTarjeta</a> ()</td></tr>
+<tr class="memdesc:gaf1a8eff29ffe6724b9754055c20eeb04"><td class="mdescLeft">&#160;</td><td class="mdescRight">REGISTRO_TARJETA: espera la tarjeta nueva (solo administrador).  <br /></td></tr>
+<tr class="memitem:gae95aa97a2dcbc2378c2c170b0be2b551" id="r_gae95aa97a2dcbc2378c2c170b0be2b551"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gae95aa97a2dcbc2378c2c170b0be2b551">atenderRegistroClave</a> ()</td></tr>
+<tr class="memdesc:gae95aa97a2dcbc2378c2c170b0be2b551"><td class="mdescLeft">&#160;</td><td class="mdescRight">REGISTRO_CLAVE: pide la clave de 4 dígitos del usuario nuevo.  <br /></td></tr>
+<tr class="memitem:ga47076baa0dfdd9802792459a115151e2" id="r_ga47076baa0dfdd9802792459a115151e2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga47076baa0dfdd9802792459a115151e2">procesarTeclaNumero</a> (char tecla, String titulo, String rango)</td></tr>
+<tr class="memdesc:ga47076baa0dfdd9802792459a115151e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maneja una tecla mientras se escribe un número de usuario.  <br /></td></tr>
+<tr class="memitem:ga965005ba633812ddcde7b0909052b560" id="r_ga965005ba633812ddcde7b0909052b560"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga965005ba633812ddcde7b0909052b560">atenderBorrarUsuario</a> ()</td></tr>
+<tr class="memdesc:ga965005ba633812ddcde7b0909052b560"><td class="mdescLeft">&#160;</td><td class="mdescRight">BORRAR_USUARIO: el administrador borra un usuario.  <br /></td></tr>
+<tr class="memitem:ga940337317a1b982442ffa70429c027ff" id="r_ga940337317a1b982442ffa70429c027ff"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga940337317a1b982442ffa70429c027ff">atenderCambiarClave</a> ()</td></tr>
+<tr class="memdesc:ga940337317a1b982442ffa70429c027ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">CAMBIAR_CLAVE: el administrador cambia la clave de un usuario.  <br /></td></tr>
+<tr class="memitem:ga2551235febcded6906d24cef4cf0ed25" id="r_ga2551235febcded6906d24cef4cf0ed25"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga2551235febcded6906d24cef4cf0ed25">atenderBloqueado</a> ()</td></tr>
+<tr class="memdesc:ga2551235febcded6906d24cef4cf0ed25"><td class="mdescLeft">&#160;</td><td class="mdescRight">BLOQUEADO: espera 30 s con cuenta regresiva y vigila la puerta.  <br /></td></tr>
+<tr class="memitem:gad1d1be26a6b28705d470b00340c37598" id="r_gad1d1be26a6b28705d470b00340c37598"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gad1d1be26a6b28705d470b00340c37598">atenderMonitoreo</a> ()</td></tr>
+<tr class="memdesc:gad1d1be26a6b28705d470b00340c37598"><td class="mdescLeft">&#160;</td><td class="mdescRight">MONITOREO: decide qué hacer con cada lectura nueva de los sensores.  <br /></td></tr>
+<tr class="memitem:ga94a5293641c80b4fa436f768e861a783" id="r_ga94a5293641c80b4fa436f768e861a783"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga94a5293641c80b4fa436f768e861a783">segundosDeAlarma</a> ()</td></tr>
+<tr class="memdesc:ga94a5293641c80b4fa436f768e861a783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Segundos que le faltan a la alarma de intrusión para quitarse sola.  <br /></td></tr>
+<tr class="memitem:ga204f0ac84e007155ee583a6865407a4c" id="r_ga204f0ac84e007155ee583a6865407a4c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga204f0ac84e007155ee583a6865407a4c">terminarAlarma</a> (bool automatica)</td></tr>
+<tr class="memdesc:ga204f0ac84e007155ee583a6865407a4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Termina la alarma y avisa en pantalla cómo se quitó.  <br /></td></tr>
+<tr class="memitem:ga55d7199f7824bda63511c651d4b6bfa1" id="r_ga55d7199f7824bda63511c651d4b6bfa1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga55d7199f7824bda63511c651d4b6bfa1">atenderAlarma</a> ()</td></tr>
+<tr class="memdesc:ga55d7199f7824bda63511c651d4b6bfa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">ALARMA: cuenta regresiva y salida.  <br /></td></tr>
+<tr class="memitem:ga58598da2371f37a8b26e0b19f7dcef62" id="r_ga58598da2371f37a8b26e0b19f7dcef62"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga58598da2371f37a8b26e0b19f7dcef62">atenderVentilador</a> ()</td></tr>
+<tr class="memdesc:ga58598da2371f37a8b26e0b19f7dcef62"><td class="mdescLeft">&#160;</td><td class="mdescRight">VENTILADOR_ACTIVO: ventilador encendido y rejilla a +90° mientras el PMV siga alto.  <br /></td></tr>
+<tr class="memitem:ga85ecd1858a493e9e2130180aa3650975" id="r_ga85ecd1858a493e9e2130180aa3650975"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga85ecd1858a493e9e2130180aa3650975">atenderServo</a> ()</td></tr>
+<tr class="memdesc:ga85ecd1858a493e9e2130180aa3650975"><td class="mdescLeft">&#160;</td><td class="mdescRight">SERVO_ACTIVO: rejilla a -90° mientras siga el frío.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Funciones atender...() que <a class="el" href="group__principal.html#gafe461d27b9c48d5921c00d521181f12f" title="Ciclo principal, sin delay().">loop()</a> llama según el estado actual. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="gaf1fec0ef6d4ad9cabbfd4bea443ae0dd" name="gaf1fec0ef6d4ad9cabbfd4bea443ae0dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf1fec0ef6d4ad9cabbfd4bea443ae0dd">&#9670;&#160;</a></span>procesarTeclaClave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void procesarTeclaClave </td>
+          <td>(</td>
+          <td class="paramtype">char</td>          <td class="paramname"><span class="paramname"><em>tecla</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>titulo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Maneja una tecla mientras se escribe una clave. </p>
+<p>'<em>' borra lo escrito; '0' a '9' agrega un dígito (máximo 4, se ven como '</em>'). </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tecla</td><td>Tecla presionada </td></tr>
+    <tr><td class="paramname">titulo</td><td>Texto de la fila 1 que se vuelve a mostrar al borrar </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01238">1238</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00351">claveEscrita</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01238">procesarTeclaClave()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01238">procesarTeclaClave()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 0 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 1 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga1b76f9f8c75de7a146d6f37ef1fafd1d" name="ga1b76f9f8c75de7a146d6f37ef1fafd1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1b76f9f8c75de7a146d6f37ef1fafd1d">&#9670;&#160;</a></span>atenderEsperandoTarjeta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderEsperandoTarjeta </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ESPERANDO_TARJETA: vigila la puerta y lee el RFID. </p>
+<p>Tarjeta registrada: pasa a ESPERANDO_CLAVE. Tarjeta desconocida: LED rojo y mensaje "Tarjeta NO autorizada" 2 s. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01260">1260</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01101">buscarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00406">ESPERANDO_CLAVE</a>, <a class="el" href="group__objetos.html#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00237">LED_ENCENDIDO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00231">LED_ROJO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01084">leerUidComoTexto()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00350">usuarioActual</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 2 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 3 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga484bd486e325d93aa0a72bed98d33ef8" name="ga484bd486e325d93aa0a72bed98d33ef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga484bd486e325d93aa0a72bed98d33ef8">&#9670;&#160;</a></span>atenderEsperandoClave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderEsperandoClave </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ESPERANDO_CLAVE: segundo factor de acceso. </p>
+<ul>
+<li>'#': clave correcta pasa a MONITOREO (LED verde y buzzer: puerta autorizada); incorrecta suma un intento y con 3 pasa a BLOQUEADO.</li>
+<li>'D': cancela y vuelve a ESPERANDO_TARJETA.</li>
+<li>'*' y dígitos: ver <a class="el" href="#gaf1fec0ef6d4ad9cabbfd4bea443ae0dd" title="Maneja una tecla mientras se escribe una clave.">procesarTeclaClave()</a>. </li>
+</ul>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01291">1291</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00357">alarmaDuranteBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00407">BLOQUEADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00351">claveEscrita</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00337">INDICE_ADMIN</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00352">intentosFallidos</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00233">LED_AZUL</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00237">LED_ENCENDIDO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00232">LED_VERDE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00356">momentoInicioBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01238">procesarTeclaClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00350">usuarioActual</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 4 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 5 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaf1a8eff29ffe6724b9754055c20eeb04" name="gaf1a8eff29ffe6724b9754055c20eeb04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf1a8eff29ffe6724b9754055c20eeb04">&#9670;&#160;</a></span>atenderRegistroTarjeta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderRegistroTarjeta </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>REGISTRO_TARJETA: espera la tarjeta nueva (solo administrador). </p>
+<p>Tarjeta nueva: pasa a REGISTRO_CLAVE. Tarjeta ya registrada: aviso. 'D' cancela y vuelve a MONITOREO. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01342">1342</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01342">atenderRegistroTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01101">buscarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="group__objetos.html#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01084">leerUidComoTexto()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00413">REGISTRO_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00359">uidNuevo</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01342">atenderRegistroTarjeta()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 6 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 7 --></div>
+</div>
+
+</div>
+</div>
+<a id="gae95aa97a2dcbc2378c2c170b0be2b551" name="gae95aa97a2dcbc2378c2c170b0be2b551"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae95aa97a2dcbc2378c2c170b0be2b551">&#9670;&#160;</a></span>atenderRegistroClave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderRegistroClave </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>REGISTRO_CLAVE: pide la clave de 4 dígitos del usuario nuevo. </p>
+<p>'#' guarda (si tiene 4 dígitos) y vuelve a MONITOREO; 'D' cancela. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01369">1369</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00351">claveEscrita</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01177">guardarUsuarioNuevo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00237">LED_ENCENDIDO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00232">LED_VERDE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01238">procesarTeclaClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00359">uidNuevo</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 8 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 9 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga47076baa0dfdd9802792459a115151e2" name="ga47076baa0dfdd9802792459a115151e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga47076baa0dfdd9802792459a115151e2">&#9670;&#160;</a></span>procesarTeclaNumero()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void procesarTeclaNumero </td>
+          <td>(</td>
+          <td class="paramtype">char</td>          <td class="paramname"><span class="paramname"><em>tecla</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>titulo</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>rango</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Maneja una tecla mientras se escribe un número de usuario. </p>
+<p>'*' borra; '0' a '9' agrega un dígito (máximo 2). </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tecla</td><td>Tecla presionada </td></tr>
+    <tr><td class="paramname">titulo</td><td>Texto de la fila 1 </td></tr>
+    <tr><td class="paramname">rango</td><td>Texto del rango permitido, por ejemplo "Num 2-5:" </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01403">1403</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00360">numeroEscrito</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01403">procesarTeclaNumero()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01403">procesarTeclaNumero()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 10 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 11 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga965005ba633812ddcde7b0909052b560" name="ga965005ba633812ddcde7b0909052b560"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga965005ba633812ddcde7b0909052b560">&#9670;&#160;</a></span>atenderBorrarUsuario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderBorrarUsuario </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>BORRAR_USUARIO: el administrador borra un usuario. </p>
+<ol type="1">
+<li>Escribe el número del usuario (2 a <a class="el" href="group__usuarios.html#gafb1a3aecfc87c33afd4f733f0e229fe4" title="Usuarios registrados.">cantidadUsuarios</a>; el 1 es el administrador y no se puede borrar) y '#'.</li>
+<li>Confirma con '#'. 'D' cancela en cualquier momento. </li>
+</ol>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01417">1417</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01196">borrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00360">numeroEscrito</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01403">procesarTeclaNumero()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00361">usuarioElegido</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 12 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 13 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga940337317a1b982442ffa70429c027ff" name="ga940337317a1b982442ffa70429c027ff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga940337317a1b982442ffa70429c027ff">&#9670;&#160;</a></span>atenderCambiarClave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderCambiarClave </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>CAMBIAR_CLAVE: el administrador cambia la clave de un usuario. </p>
+<ol type="1">
+<li>Escribe el número del usuario (1 a <a class="el" href="group__usuarios.html#gafb1a3aecfc87c33afd4f733f0e229fe4" title="Usuarios registrados.">cantidadUsuarios</a>) y '#'.</li>
+<li>Escribe la clave nueva de 4 dígitos y '#'. 'D' cancela. </li>
+</ol>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01456">1456</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00351">claveEscrita</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01115">direccionUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00360">numeroEscrito</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01238">procesarTeclaClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01403">procesarTeclaNumero()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00361">usuarioElegido</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 14 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 15 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga2551235febcded6906d24cef4cf0ed25" name="ga2551235febcded6906d24cef4cf0ed25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2551235febcded6906d24cef4cf0ed25">&#9670;&#160;</a></span>atenderBloqueado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderBloqueado </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>BLOQUEADO: espera 30 s con cuenta regresiva y vigila la puerta. </p>
+<p>Al terminar borra los intentos y vuelve a ESPERANDO_TARJETA. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01528">1528</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00357">alarmaDuranteBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00352">intentosFallidos</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00356">momentoInicioBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00358">momentoUltimoSegundo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01517">segundosDeBloqueo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00428">TIEMPO_BLOQUEO</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 16 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 17 --></div>
+</div>
+
+</div>
+</div>
+<a id="gad1d1be26a6b28705d470b00340c37598" name="gad1d1be26a6b28705d470b00340c37598"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad1d1be26a6b28705d470b00340c37598">&#9670;&#160;</a></span>atenderMonitoreo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderMonitoreo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>MONITOREO: decide qué hacer con cada lectura nueva de los sensores. </p>
+<p>Orden de prioridad:</p><ol type="1">
+<li>3 lecturas seguidas &gt; 30 °C: ALARMA "TEMP ALTA".</li>
+<li>Puerta abierta o poca luz: no se climatiza (lo informa por serie).</li>
+<li>PMV &gt; pmvAlto: VENTILADOR_ACTIVO. PMV &lt; pmvBajo: SERVO_ACTIVO.</li>
+</ol>
+<p>Teclas: 'D' cierra la sesión; 'A' (solo administrador) registra una tarjeta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01557">1557</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00409">ALARMA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01557">atenderMonitoreo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00414">BORRAR_USUARIO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00415">CAMBIAR_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00385">hayLecturaNueva</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00337">INDICE_ADMIN</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00384">lecturasCalientes</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00382">luz</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00375">LUZ_OSCURO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00331">MAX_USUARIOS</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00353">motivoAlarma</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00383">pmv</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00328">Usuario::pmvAlto</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00327">Usuario::pmvBajo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00657">puertaEstaAbierta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00476">puertaSeAbrio</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00412">REGISTRO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00411">SERVO_ACTIVO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00350">usuarioActual</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00410">VENTILADOR_ACTIVO</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01557">atenderMonitoreo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 18 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 19 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga94a5293641c80b4fa436f768e861a783" name="ga94a5293641c80b4fa436f768e861a783"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga94a5293641c80b4fa436f768e861a783">&#9670;&#160;</a></span>segundosDeAlarma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int segundosDeAlarma </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Segundos que le faltan a la alarma de intrusión para quitarse sola. </p>
+<dl class="section return"><dt>Devuelve</dt><dd>Segundos, redondeados hacia arriba (0 si ya pasaron los 3 s) </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01622">1622</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00432">momentoEntradaEstado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01622">segundosDeAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00354">TIEMPO_ALARMA_INTRUSION</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01634">dibujarAlarma()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01622">segundosDeAlarma()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 20 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 21 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga204f0ac84e007155ee583a6865407a4c" name="ga204f0ac84e007155ee583a6865407a4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga204f0ac84e007155ee583a6865407a4c">&#9670;&#160;</a></span>terminarAlarma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void terminarAlarma </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>automatica</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Termina la alarma y avisa en pantalla cómo se quitó. </p>
+<p>Si la alarma interrumpió un bloqueo que no ha terminado, vuelve a BLOQUEADO con el tiempo que faltaba; si no, vuelve a ESPERANDO_TARJETA. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">automatica</td><td>true si se quitó sola (3 s), false si fue con '#' </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01651">1651</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00357">alarmaDuranteBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00407">BLOQUEADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00352">intentosFallidos</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01517">segundosDeBloqueo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01651">terminarAlarma()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01651">terminarAlarma()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 22 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 23 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga55d7199f7824bda63511c651d4b6bfa1" name="ga55d7199f7824bda63511c651d4b6bfa1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga55d7199f7824bda63511c651d4b6bfa1">&#9670;&#160;</a></span>atenderAlarma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderAlarma </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ALARMA: cuenta regresiva y salida. </p>
+<ul>
+<li>Intrusión: con la puerta cerrada se quita sola a los 3 s o antes con '#'. Con la puerta abierta sigue y pide cerrarla.</li>
+<li>Temperatura alta: solo se quita con '#'. </li>
+</ul>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01670">1670</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01634">dibujarAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00353">motivoAlarma</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00657">puertaEstaAbierta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01622">segundosDeAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01651">terminarAlarma()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00355">ultimoSegundoAlarma</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 24 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 25 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga58598da2371f37a8b26e0b19f7dcef62" name="ga58598da2371f37a8b26e0b19f7dcef62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga58598da2371f37a8b26e0b19f7dcef62">&#9670;&#160;</a></span>atenderVentilador()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderVentilador </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>VENTILADOR_ACTIVO: ventilador encendido y rejilla a +90° mientras el PMV siga alto. </p>
+<p>En cada lectura nueva, pasados <a class="el" href="group__usuarios.html#gaf295b973a72072a1a2c84c2311bbf114" title="Tiempo mínimo en VENTILADOR_ACTIVO o SERVO_ACTIVO (ms).">TIEMPO_MINIMO_ACTUADOR</a> ms, vuelve a MONITOREO (se apaga y la rejilla vuelve a 0°) si el PMV ya no supera pmvAlto, si se abrió la puerta o si hay poca luz. 'D' cierra la sesión. Revisa la alarma de temperatura. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01705">1705</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00409">ALARMA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01705">atenderVentilador()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00385">hayLecturaNueva</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00384">lecturasCalientes</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00382">luz</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00375">LUZ_OSCURO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00432">momentoEntradaEstado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00353">motivoAlarma</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00383">pmv</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00328">Usuario::pmvAlto</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00657">puertaEstaAbierta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00336">TIEMPO_MINIMO_ACTUADOR</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00350">usuarioActual</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01705">atenderVentilador()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 26 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 27 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga85ecd1858a493e9e2130180aa3650975" name="ga85ecd1858a493e9e2130180aa3650975"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga85ecd1858a493e9e2130180aa3650975">&#9670;&#160;</a></span>atenderServo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void atenderServo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>SERVO_ACTIVO: rejilla a -90° mientras siga el frío. </p>
+<p>En cada lectura nueva, pasados <a class="el" href="group__usuarios.html#gaf295b973a72072a1a2c84c2311bbf114" title="Tiempo mínimo en VENTILADOR_ACTIVO o SERVO_ACTIVO (ms).">TIEMPO_MINIMO_ACTUADOR</a> ms, vuelve a MONITOREO (y la rejilla vuelve a 0°) si el PMV ya no está por debajo de pmvBajo, si se abrió la puerta o si hay poca luz. 'D' cierra la sesión. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01735">1735</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01735">atenderServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00385">hayLecturaNueva</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00382">luz</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00375">LUZ_OSCURO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00432">momentoEntradaEstado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00383">pmv</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00327">Usuario::pmvBajo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00657">puertaEstaAbierta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00300">teclado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00336">TIEMPO_MINIMO_ACTUADOR</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00350">usuarioActual</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01735">atenderServo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 28 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 29 --></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado el <span class="timestamp"></span> para Control de acceso y confort termico por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

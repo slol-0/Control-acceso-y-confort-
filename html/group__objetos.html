@@ -1,0 +1,644 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Objetos de hardware</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico<span id="projectnumber">&#160;8.0</span>
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__objetos.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Objetos de hardware </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Un objeto por cada componente que usa una librería.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:ga3bc088548d533d237d744850034193c8" id="r_ga3bc088548d533d237d744850034193c8"><td class="memItemLeft">DHT&#160;</td><td class="memItemRight"><a class="el" href="#ga3bc088548d533d237d744850034193c8">sensorDHT11</a> (<a class="el" href="group__config.html#gac301404348b796d761fba65802fcb32e">PIN_DHT11</a>, DHT11)</td></tr>
+<tr class="memdesc:ga3bc088548d533d237d744850034193c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">DHT11 (librería DHT de Adafruit).  <br /></td></tr>
+<tr class="memitem:gaba487de7b03bbc3675bd1c93468f38c3" id="r_gaba487de7b03bbc3675bd1c93468f38c3"><td class="memItemLeft">MFRC522&#160;</td><td class="memItemRight"><a class="el" href="#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID</a> (<a class="el" href="group__config.html#gaa69d1558b83acb753380f9e0e561dfb4">PIN_RFID_SDA</a>, <a class="el" href="group__config.html#ga2d9646f01546e3e847b61d63e0a7777d">PIN_RFID_RST</a>)</td></tr>
+<tr class="memdesc:gaba487de7b03bbc3675bd1c93468f38c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lector RFID RC522.  <br /></td></tr>
+<tr class="memitem:ga900afe7f7a79a8e88b522319be8e4f27" id="r_ga900afe7f7a79a8e88b522319be8e4f27"><td class="memItemLeft">Adafruit_LiquidCrystal&#160;</td><td class="memItemRight"><a class="el" href="#ga900afe7f7a79a8e88b522319be8e4f27">pantalla</a> (12, 11, 5, 4, 3, 2)</td></tr>
+<tr class="memdesc:ga900afe7f7a79a8e88b522319be8e4f27"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD 16x2: RS, E, D4, D5, D6, D7.  <br /></td></tr>
+<tr class="memitem:ga755e007f529b41f1c9568d519c86589e" id="r_ga755e007f529b41f1c9568d519c86589e"><td class="memItemLeft">LiquidLine&#160;</td><td class="memItemRight"><a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior</a> (0, 0, <a class="el" href="#gacc479275c64c51842f6b72438287862a">textoLinea1</a>)</td></tr>
+<tr class="memdesc:ga755e007f529b41f1c9568d519c86589e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fila 1 del LCD (LiquidMenu).  <br /></td></tr>
+<tr class="memitem:gaeb1e6d7f414f6598c3daaae6fadb0bef" id="r_gaeb1e6d7f414f6598c3daaae6fadb0bef"><td class="memItemLeft">LiquidLine&#160;</td><td class="memItemRight"><a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior</a> (0, 1, <a class="el" href="#ga6edf20034b2a9ccf28e12e574cf08e33">textoLinea2</a>)</td></tr>
+<tr class="memdesc:gaeb1e6d7f414f6598c3daaae6fadb0bef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fila 2 del LCD (LiquidMenu).  <br /></td></tr>
+<tr class="memitem:ga822ed44b9259aea5aacb58d1e1a6bab2" id="r_ga822ed44b9259aea5aacb58d1e1a6bab2"><td class="memItemLeft">LiquidScreen&#160;</td><td class="memItemRight"><a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto</a> (<a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior</a>, <a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior</a>)</td></tr>
+<tr class="memdesc:ga822ed44b9259aea5aacb58d1e1a6bab2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pantalla de dos líneas.  <br /></td></tr>
+<tr class="memitem:gae901f7008adeb1f1bb91470f48ff2e64" id="r_gae901f7008adeb1f1bb91470f48ff2e64"><td class="memItemLeft">LiquidMenu&#160;</td><td class="memItemRight"><a class="el" href="#gae901f7008adeb1f1bb91470f48ff2e64">menu</a> (<a class="el" href="#ga900afe7f7a79a8e88b522319be8e4f27">pantalla</a>, <a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto</a>)</td></tr>
+<tr class="memdesc:gae901f7008adeb1f1bb91470f48ff2e64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Menú que dibuja la pantalla en el LCD.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ga78e079c658bb74084cba1f05475e9c0a" id="r_ga78e079c658bb74084cba1f05475e9c0a"><td class="memItemLeft">Servo&#160;</td><td class="memItemRight"><a class="el" href="#ga78e079c658bb74084cba1f05475e9c0a">servomotor</a></td></tr>
+<tr class="memdesc:ga78e079c658bb74084cba1f05475e9c0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Servo de la rejilla del clima.  <br /></td></tr>
+<tr class="memitem:gacc479275c64c51842f6b72438287862a" id="r_gacc479275c64c51842f6b72438287862a"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#gacc479275c64c51842f6b72438287862a">textoLinea1</a> [17] = &quot;&quot;</td></tr>
+<tr class="memdesc:gacc479275c64c51842f6b72438287862a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto de la fila 1 del LCD (16 caracteres).  <br /></td></tr>
+<tr class="memitem:ga6edf20034b2a9ccf28e12e574cf08e33" id="r_ga6edf20034b2a9ccf28e12e574cf08e33"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#ga6edf20034b2a9ccf28e12e574cf08e33">textoLinea2</a> [17] = &quot;&quot;</td></tr>
+<tr class="memdesc:ga6edf20034b2a9ccf28e12e574cf08e33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto de la fila 2 del LCD (16 caracteres).  <br /></td></tr>
+<tr class="memitem:gaf23122c8ec80e5433ec52a1a453db68a" id="r_gaf23122c8ec80e5433ec52a1a453db68a"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a> = 4</td></tr>
+<tr class="memdesc:gaf23122c8ec80e5433ec52a1a453db68a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filas del teclado.  <br /></td></tr>
+<tr class="memitem:gafb4ab63566c1b5c644132c61547e83cf" id="r_gafb4ab63566c1b5c644132c61547e83cf"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a> = 4</td></tr>
+<tr class="memdesc:gafb4ab63566c1b5c644132c61547e83cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Columnas del teclado.  <br /></td></tr>
+<tr class="memitem:ga87bdb1f50da6d2ab1cab6c51031435d0" id="r_ga87bdb1f50da6d2ab1cab6c51031435d0"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="#ga87bdb1f50da6d2ab1cab6c51031435d0">teclas</a> [<a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>][<a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>]</td></tr>
+<tr class="memdesc:ga87bdb1f50da6d2ab1cab6c51031435d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Distribución de las teclas del teclado 4x4.  <br /></td></tr>
+<tr class="memitem:gad243ec4d9e9fedf0e5b1157d35620176" id="r_gad243ec4d9e9fedf0e5b1157d35620176"><td class="memItemLeft">byte&#160;</td><td class="memItemRight"><a class="el" href="#gad243ec4d9e9fedf0e5b1157d35620176">pinesFilas</a> [<a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>] = {30, 32, 34, 36}</td></tr>
+<tr class="memdesc:gad243ec4d9e9fedf0e5b1157d35620176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las filas.  <br /></td></tr>
+<tr class="memitem:ga1e16f0f703870845559d2d6207c0d00b" id="r_ga1e16f0f703870845559d2d6207c0d00b"><td class="memItemLeft">byte&#160;</td><td class="memItemRight"><a class="el" href="#ga1e16f0f703870845559d2d6207c0d00b">pinesColumnas</a> [<a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>] = {38, 40, 42, 44}</td></tr>
+<tr class="memdesc:ga1e16f0f703870845559d2d6207c0d00b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las columnas.  <br /></td></tr>
+<tr class="memitem:gaea7a1b4fab75ae5bad9fbbc61bdb5289" id="r_gaea7a1b4fab75ae5bad9fbbc61bdb5289"><td class="memItemLeft">Keypad&#160;</td><td class="memItemRight"><a class="el" href="#gaea7a1b4fab75ae5bad9fbbc61bdb5289">teclado</a> = Keypad(makeKeymap(<a class="el" href="#ga87bdb1f50da6d2ab1cab6c51031435d0">teclas</a>), <a class="el" href="#gad243ec4d9e9fedf0e5b1157d35620176">pinesFilas</a>, <a class="el" href="#ga1e16f0f703870845559d2d6207c0d00b">pinesColumnas</a>, <a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>, <a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>)</td></tr>
+<tr class="memdesc:gaea7a1b4fab75ae5bad9fbbc61bdb5289"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado 4x4.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Un objeto por cada componente que usa una librería. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="ga3bc088548d533d237d744850034193c8" name="ga3bc088548d533d237d744850034193c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3bc088548d533d237d744850034193c8">&#9670;&#160;</a></span>sensorDHT11()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DHT sensorDHT11 </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__config.html#gac301404348b796d761fba65802fcb32e">PIN_DHT11</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">DHT11</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>DHT11 (librería DHT de Adafruit). </p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00244">PIN_DHT11</a> y <a class="el" href="#ga3bc088548d533d237d744850034193c8">sensorDHT11()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>, <a class="el" href="#ga3bc088548d533d237d744850034193c8">sensorDHT11()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 0 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 1 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaba487de7b03bbc3675bd1c93468f38c3" name="gaba487de7b03bbc3675bd1c93468f38c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaba487de7b03bbc3675bd1c93468f38c3">&#9670;&#160;</a></span>lectorRFID()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MFRC522 lectorRFID </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__config.html#gaa69d1558b83acb753380f9e0e561dfb4">PIN_RFID_SDA</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__config.html#ga2d9646f01546e3e847b61d63e0a7777d">PIN_RFID_RST</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lector RFID RC522. </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00248">PIN_RFID_RST</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00247">PIN_RFID_SDA</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01342">atenderRegistroTarjeta()</a>, <a class="el" href="#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01084">leerUidComoTexto()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 2 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 3 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga900afe7f7a79a8e88b522319be8e4f27" name="ga900afe7f7a79a8e88b522319be8e4f27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga900afe7f7a79a8e88b522319be8e4f27">&#9670;&#160;</a></span>pantalla()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Adafruit_LiquidCrystal pantalla </td>
+          <td>(</td>
+          <td class="paramtype">12</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">11</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">5</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">4</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">3</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">2</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD 16x2: RS, E, D4, D5, D6, D7. </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#ga900afe7f7a79a8e88b522319be8e4f27">pantalla()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#gae901f7008adeb1f1bb91470f48ff2e64">menu()</a>, <a class="el" href="#ga900afe7f7a79a8e88b522319be8e4f27">pantalla()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 4 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 5 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga755e007f529b41f1c9568d519c86589e" name="ga755e007f529b41f1c9568d519c86589e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga755e007f529b41f1c9568d519c86589e">&#9670;&#160;</a></span>lineaSuperior()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">LiquidLine lineaSuperior </td>
+          <td>(</td>
+          <td class="paramtype">0</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">0</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#gacc479275c64c51842f6b72438287862a">textoLinea1</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fila 1 del LCD (LiquidMenu). </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00282">textoLinea1</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior()</a> y <a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 6 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 7 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaeb1e6d7f414f6598c3daaae6fadb0bef" name="gaeb1e6d7f414f6598c3daaae6fadb0bef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">&#9670;&#160;</a></span>lineaInferior()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">LiquidLine lineaInferior </td>
+          <td>(</td>
+          <td class="paramtype">0</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">1</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ga6edf20034b2a9ccf28e12e574cf08e33">textoLinea2</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fila 2 del LCD (LiquidMenu). </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00283">textoLinea2</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior()</a> y <a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 8 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 9 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga822ed44b9259aea5aacb58d1e1a6bab2" name="ga822ed44b9259aea5aacb58d1e1a6bab2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga822ed44b9259aea5aacb58d1e1a6bab2">&#9670;&#160;</a></span>pantallaTexto()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">LiquidScreen pantallaTexto </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pantalla de dos líneas. </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior()</a>, <a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior()</a> y <a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#gae901f7008adeb1f1bb91470f48ff2e64">menu()</a> y <a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 10 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 11 --></div>
+</div>
+
+</div>
+</div>
+<a id="gae901f7008adeb1f1bb91470f48ff2e64" name="gae901f7008adeb1f1bb91470f48ff2e64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae901f7008adeb1f1bb91470f48ff2e64">&#9670;&#160;</a></span>menu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">LiquidMenu menu </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga900afe7f7a79a8e88b522319be8e4f27">pantalla</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Menú que dibuja la pantalla en el LCD. </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#gae901f7008adeb1f1bb91470f48ff2e64">menu()</a>, <a class="el" href="#ga900afe7f7a79a8e88b522319be8e4f27">pantalla()</a> y <a class="el" href="#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#gae901f7008adeb1f1bb91470f48ff2e64">menu()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 12 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 13 --></div>
+</div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="ga78e079c658bb74084cba1f05475e9c0a" name="ga78e079c658bb74084cba1f05475e9c0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga78e079c658bb74084cba1f05475e9c0a">&#9670;&#160;</a></span>servomotor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Servo servomotor</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Servo de la rejilla del clima. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00279">279</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01823">soltarServo()</a>.</p>
+
+</div>
+</div>
+<a id="gacc479275c64c51842f6b72438287862a" name="gacc479275c64c51842f6b72438287862a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacc479275c64c51842f6b72438287862a">&#9670;&#160;</a></span>textoLinea1</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char textoLinea1[17] = &quot;&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texto de la fila 1 del LCD (16 caracteres). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00282">282</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#ga755e007f529b41f1c9568d519c86589e">lineaSuperior()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>.</p>
+
+</div>
+</div>
+<a id="ga6edf20034b2a9ccf28e12e574cf08e33" name="ga6edf20034b2a9ccf28e12e574cf08e33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6edf20034b2a9ccf28e12e574cf08e33">&#9670;&#160;</a></span>textoLinea2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char textoLinea2[17] = &quot;&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Texto de la fila 2 del LCD (16 caracteres). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00283">283</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>.</p>
+
+</div>
+</div>
+<a id="gaf23122c8ec80e5433ec52a1a453db68a" name="gaf23122c8ec80e5433ec52a1a453db68a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf23122c8ec80e5433ec52a1a453db68a">&#9670;&#160;</a></span>FILAS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const byte FILAS = 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Filas del teclado. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00289">289</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+</div>
+</div>
+<a id="gafb4ab63566c1b5c644132c61547e83cf" name="gafb4ab63566c1b5c644132c61547e83cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafb4ab63566c1b5c644132c61547e83cf">&#9670;&#160;</a></span>COLUMNAS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const byte COLUMNAS = 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Columnas del teclado. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00290">290</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga87bdb1f50da6d2ab1cab6c51031435d0" name="ga87bdb1f50da6d2ab1cab6c51031435d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga87bdb1f50da6d2ab1cab6c51031435d0">&#9670;&#160;</a></span>teclas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">char teclas[<a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>][<a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">            = {</div>
+<div class="line">  {<span class="charliteral">&#39;1&#39;</span>, <span class="charliteral">&#39;2&#39;</span>, <span class="charliteral">&#39;3&#39;</span>, <span class="charliteral">&#39;A&#39;</span>},</div>
+<div class="line">  {<span class="charliteral">&#39;4&#39;</span>, <span class="charliteral">&#39;5&#39;</span>, <span class="charliteral">&#39;6&#39;</span>, <span class="charliteral">&#39;B&#39;</span>},</div>
+<div class="line">  {<span class="charliteral">&#39;7&#39;</span>, <span class="charliteral">&#39;8&#39;</span>, <span class="charliteral">&#39;9&#39;</span>, <span class="charliteral">&#39;C&#39;</span>},</div>
+<div class="line">  {<span class="charliteral">&#39;*&#39;</span>, <span class="charliteral">&#39;0&#39;</span>, <span class="charliteral">&#39;#&#39;</span>, <span class="charliteral">&#39;D&#39;</span>}</div>
+<div class="line">}</div>
+</div><!-- fragment -->
+<p>Distribución de las teclas del teclado 4x4. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00292">292</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+</div>
+</div>
+<a id="gad243ec4d9e9fedf0e5b1157d35620176" name="gad243ec4d9e9fedf0e5b1157d35620176"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad243ec4d9e9fedf0e5b1157d35620176">&#9670;&#160;</a></span>pinesFilas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">byte pinesFilas[<a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>] = {30, 32, 34, 36}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pines de las filas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00298">298</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+</div>
+</div>
+<a id="ga1e16f0f703870845559d2d6207c0d00b" name="ga1e16f0f703870845559d2d6207c0d00b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1e16f0f703870845559d2d6207c0d00b">&#9670;&#160;</a></span>pinesColumnas</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">byte pinesColumnas[<a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>] = {38, 40, 42, 44}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pines de las columnas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00299">299</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+</div>
+</div>
+<a id="gaea7a1b4fab75ae5bad9fbbc61bdb5289" name="gaea7a1b4fab75ae5bad9fbbc61bdb5289"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaea7a1b4fab75ae5bad9fbbc61bdb5289">&#9670;&#160;</a></span>teclado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Keypad teclado = Keypad(makeKeymap(<a class="el" href="#ga87bdb1f50da6d2ab1cab6c51031435d0">teclas</a>), <a class="el" href="#gad243ec4d9e9fedf0e5b1157d35620176">pinesFilas</a>, <a class="el" href="#ga1e16f0f703870845559d2d6207c0d00b">pinesColumnas</a>, <a class="el" href="#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>, <a class="el" href="#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Teclado 4x4. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00300">300</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01557">atenderMonitoreo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01342">atenderRegistroTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01735">atenderServo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01705">atenderVentilador()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado el <span class="timestamp"></span> para Control de acceso y confort termico por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,588 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Configuración y pines</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico<span id="projectnumber">&#160;8.0</span>
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__config.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Configuración y pines </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Pines del Arduino Mega y ajustes del hardware.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:gad29a6f5074a504a10f29a6d86597dfe3" id="r_gad29a6f5074a504a10f29a6d86597dfe3"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gad29a6f5074a504a10f29a6d86597dfe3">LED_ROJO</a> = 24</td></tr>
+<tr class="memdesc:gad29a6f5074a504a10f29a6d86597dfe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB, color rojo.  <br /></td></tr>
+<tr class="memitem:gafecf5880854967ecd6ac5f81d038226e" id="r_gafecf5880854967ecd6ac5f81d038226e"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gafecf5880854967ecd6ac5f81d038226e">LED_VERDE</a> = 26</td></tr>
+<tr class="memdesc:gafecf5880854967ecd6ac5f81d038226e"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB, color verde.  <br /></td></tr>
+<tr class="memitem:gaaa703bd775a43499bc94ca89363ab6be" id="r_gaaa703bd775a43499bc94ca89363ab6be"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gaaa703bd775a43499bc94ca89363ab6be">LED_AZUL</a> = 28</td></tr>
+<tr class="memdesc:gaaa703bd775a43499bc94ca89363ab6be"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB, color azul.  <br /></td></tr>
+<tr class="memitem:ga8714e1300add0af7e078700fc8cc6a79" id="r_ga8714e1300add0af7e078700fc8cc6a79"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga8714e1300add0af7e078700fc8cc6a79">LED_ENCENDIDO</a> = HIGH</td></tr>
+<tr class="memdesc:ga8714e1300add0af7e078700fc8cc6a79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que enciende el LED.  <br /></td></tr>
+<tr class="memitem:gaa9fdf4686fd4da08330454c8525d92f5" id="r_gaa9fdf4686fd4da08330454c8525d92f5"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gaa9fdf4686fd4da08330454c8525d92f5">LED_APAGADO</a> = LOW</td></tr>
+<tr class="memdesc:gaa9fdf4686fd4da08330454c8525d92f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que apaga el LED.  <br /></td></tr>
+<tr class="memitem:ga1fff7633dc39404cb08cd14aca3fd183" id="r_ga1fff7633dc39404cb08cd14aca3fd183"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga1fff7633dc39404cb08cd14aca3fd183">PIN_BUZZER</a> = 23</td></tr>
+<tr class="memdesc:ga1fff7633dc39404cb08cd14aca3fd183"><td class="mdescLeft">&#160;</td><td class="mdescRight">Buzzer.  <br /></td></tr>
+<tr class="memitem:gafe4128cb9deeb9dba3010edc85658de2" id="r_gafe4128cb9deeb9dba3010edc85658de2"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gafe4128cb9deeb9dba3010edc85658de2">PIN_HALL</a> = 22</td></tr>
+<tr class="memdesc:gafe4128cb9deeb9dba3010edc85658de2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor Hall (salida D0 del módulo): puerta abierta o cerrada.  <br /></td></tr>
+<tr class="memitem:ga2e0598adaa629f8988ed34d52cea7231" id="r_ga2e0598adaa629f8988ed34d52cea7231"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga2e0598adaa629f8988ed34d52cea7231">PIN_RELE</a> = 25</td></tr>
+<tr class="memdesc:ga2e0598adaa629f8988ed34d52cea7231"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada IN del relé del ventilador.  <br /></td></tr>
+<tr class="memitem:gae1e0b317f35c61409381a32ea905ba67" id="r_gae1e0b317f35c61409381a32ea905ba67"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gae1e0b317f35c61409381a32ea905ba67">PIN_SERVO</a> = 8</td></tr>
+<tr class="memdesc:gae1e0b317f35c61409381a32ea905ba67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Señal del servo de la rejilla del clima.  <br /></td></tr>
+<tr class="memitem:gac301404348b796d761fba65802fcb32e" id="r_gac301404348b796d761fba65802fcb32e"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gac301404348b796d761fba65802fcb32e">PIN_DHT11</a> = 6</td></tr>
+<tr class="memdesc:gac301404348b796d761fba65802fcb32e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor de temperatura y humedad DHT11.  <br /></td></tr>
+<tr class="memitem:ga168c230fd7fb4b595d05aee494aa28a0" id="r_ga168c230fd7fb4b595d05aee494aa28a0"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga168c230fd7fb4b595d05aee494aa28a0">PIN_LM35</a> = A0</td></tr>
+<tr class="memdesc:ga168c230fd7fb4b595d05aee494aa28a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">LM35: temperatura radiante y respaldo del DHT11.  <br /></td></tr>
+<tr class="memitem:ga82329b40568998edd846dee53fb60618" id="r_ga82329b40568998edd846dee53fb60618"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga82329b40568998edd846dee53fb60618">PIN_LDR</a> = A1</td></tr>
+<tr class="memdesc:ga82329b40568998edd846dee53fb60618"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor de luz (fotorresistencia).  <br /></td></tr>
+<tr class="memitem:gaa69d1558b83acb753380f9e0e561dfb4" id="r_gaa69d1558b83acb753380f9e0e561dfb4"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gaa69d1558b83acb753380f9e0e561dfb4">PIN_RFID_SDA</a> = 53</td></tr>
+<tr class="memdesc:gaa69d1558b83acb753380f9e0e561dfb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">SDA (SS) del lector RC522.  <br /></td></tr>
+<tr class="memitem:ga2d9646f01546e3e847b61d63e0a7777d" id="r_ga2d9646f01546e3e847b61d63e0a7777d"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga2d9646f01546e3e847b61d63e0a7777d">PIN_RFID_RST</a> = 49</td></tr>
+<tr class="memdesc:ga2d9646f01546e3e847b61d63e0a7777d"><td class="mdescLeft">&#160;</td><td class="mdescRight">RST del lector RC522.  <br /></td></tr>
+<tr class="memitem:ga026e85f2fc65b01fecf118f36b493f5b" id="r_ga026e85f2fc65b01fecf118f36b493f5b"><td class="memItemLeft">const bool&#160;</td><td class="memItemRight"><a class="el" href="#ga026e85f2fc65b01fecf118f36b493f5b">CALIBRAR_HALL</a> = true</td></tr>
+<tr class="memdesc:ga026e85f2fc65b01fecf118f36b493f5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">true: al encender, el nivel que tenga el sensor Hall se toma como "puerta
+cerrada".  <br /></td></tr>
+<tr class="memitem:gac46678b7a3ea4ee84eee91d6157cd4fe" id="r_gac46678b7a3ea4ee84eee91d6157cd4fe"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gac46678b7a3ea4ee84eee91d6157cd4fe">hallPuertaCerrada</a> = HIGH</td></tr>
+<tr class="memdesc:gac46678b7a3ea4ee84eee91d6157cd4fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel del Hall con la puerta cerrada (se mide en <a class="el" href="group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Inicialización del sistema.">setup()</a>).  <br /></td></tr>
+<tr class="memitem:ga3094a5b3c922db30559ccbcbb5668870" id="r_ga3094a5b3c922db30559ccbcbb5668870"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#ga3094a5b3c922db30559ccbcbb5668870">TIEMPO_ANTIREBOTE</a> = 50</td></tr>
+<tr class="memdesc:ga3094a5b3c922db30559ccbcbb5668870"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms que debe durar un cambio del Hall para contarlo  <br /></td></tr>
+<tr class="memitem:ga1c6da1b5a5008631c5c26ac323b59e19" id="r_ga1c6da1b5a5008631c5c26ac323b59e19"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga1c6da1b5a5008631c5c26ac323b59e19">RELE_ENCENDIDO</a> = HIGH</td></tr>
+<tr class="memdesc:ga1c6da1b5a5008631c5c26ac323b59e19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que enciende el relé.  <br /></td></tr>
+<tr class="memitem:ga2a84f911cce707970265886564f86348" id="r_ga2a84f911cce707970265886564f86348"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga2a84f911cce707970265886564f86348">RELE_APAGADO</a> = (<a class="el" href="#ga1c6da1b5a5008631c5c26ac323b59e19">RELE_ENCENDIDO</a> == HIGH) ? LOW : HIGH</td></tr>
+<tr class="memdesc:ga2a84f911cce707970265886564f86348"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que apaga el relé  <br /></td></tr>
+<tr class="memitem:ga1a6756c68263a2f25d2992f6a66cf9fa" id="r_ga1a6756c68263a2f25d2992f6a66cf9fa"><td class="memItemLeft">const bool&#160;</td><td class="memItemRight"><a class="el" href="#ga1a6756c68263a2f25d2992f6a66cf9fa">USAR_SENSOR_PUERTA</a> = true</td></tr>
+<tr class="memdesc:ga1a6756c68263a2f25d2992f6a66cf9fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">false si NO hay sensor Hall conectado (o para pruebas): la puerta se considera siempre cerrada y sí se climatiza.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Pines del Arduino Mega y ajustes del hardware. </p>
+</div><a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="gad29a6f5074a504a10f29a6d86597dfe3" name="gad29a6f5074a504a10f29a6d86597dfe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad29a6f5074a504a10f29a6d86597dfe3">&#9670;&#160;</a></span>LED_ROJO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int LED_ROJO = 24</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED RGB, color rojo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00231">231</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+
+</div>
+</div>
+<a id="gafecf5880854967ecd6ac5f81d038226e" name="gafecf5880854967ecd6ac5f81d038226e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafecf5880854967ecd6ac5f81d038226e">&#9670;&#160;</a></span>LED_VERDE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int LED_VERDE = 26</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED RGB, color verde. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00232">232</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+
+</div>
+</div>
+<a id="gaaa703bd775a43499bc94ca89363ab6be" name="gaaa703bd775a43499bc94ca89363ab6be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaaa703bd775a43499bc94ca89363ab6be">&#9670;&#160;</a></span>LED_AZUL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int LED_AZUL = 28</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED RGB, color azul. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00233">233</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+
+</div>
+</div>
+<a id="ga8714e1300add0af7e078700fc8cc6a79" name="ga8714e1300add0af7e078700fc8cc6a79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8714e1300add0af7e078700fc8cc6a79">&#9670;&#160;</a></span>LED_ENCENDIDO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int LED_ENCENDIDO = HIGH</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nivel que enciende el LED. </p>
+<p>El LED RGB es de cátodo común: HIGH enciende. Si fuera de ánodo común, se intercambian este valor y <a class="el" href="#gaa9fdf4686fd4da08330454c8525d92f5" title="Nivel que apaga el LED.">LED_APAGADO</a>. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00237">237</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01766">cambiarParpadeo()</a>.</p>
+
+</div>
+</div>
+<a id="gaa9fdf4686fd4da08330454c8525d92f5" name="gaa9fdf4686fd4da08330454c8525d92f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa9fdf4686fd4da08330454c8525d92f5">&#9670;&#160;</a></span>LED_APAGADO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int LED_APAGADO = LOW</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nivel que apaga el LED. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00238">238</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01766">cambiarParpadeo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a>.</p>
+
+</div>
+</div>
+<a id="ga1fff7633dc39404cb08cd14aca3fd183" name="ga1fff7633dc39404cb08cd14aca3fd183"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1fff7633dc39404cb08cd14aca3fd183">&#9670;&#160;</a></span>PIN_BUZZER</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_BUZZER = 23</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Buzzer. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00240">240</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01766">cambiarParpadeo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+
+</div>
+</div>
+<a id="gafe4128cb9deeb9dba3010edc85658de2" name="gafe4128cb9deeb9dba3010edc85658de2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafe4128cb9deeb9dba3010edc85658de2">&#9670;&#160;</a></span>PIN_HALL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_HALL = 22</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sensor Hall (salida D0 del módulo): puerta abierta o cerrada. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00241">241</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00646">informarCambioPuerta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00488">TIMER1_COMPB_vect()</a>.</p>
+
+</div>
+</div>
+<a id="ga2e0598adaa629f8988ed34d52cea7231" name="ga2e0598adaa629f8988ed34d52cea7231"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2e0598adaa629f8988ed34d52cea7231">&#9670;&#160;</a></span>PIN_RELE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_RELE = 25</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Entrada IN del relé del ventilador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00242">242</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a>.</p>
+
+</div>
+</div>
+<a id="gae1e0b317f35c61409381a32ea905ba67" name="gae1e0b317f35c61409381a32ea905ba67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae1e0b317f35c61409381a32ea905ba67">&#9670;&#160;</a></span>PIN_SERVO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_SERVO = 8</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Señal del servo de la rejilla del clima. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00243">243</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>.</p>
+
+</div>
+</div>
+<a id="gac301404348b796d761fba65802fcb32e" name="gac301404348b796d761fba65802fcb32e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac301404348b796d761fba65802fcb32e">&#9670;&#160;</a></span>PIN_DHT11</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_DHT11 = 6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sensor de temperatura y humedad DHT11. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00244">244</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="group__objetos.html#ga3bc088548d533d237d744850034193c8">sensorDHT11()</a>.</p>
+
+</div>
+</div>
+<a id="ga168c230fd7fb4b595d05aee494aa28a0" name="ga168c230fd7fb4b595d05aee494aa28a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga168c230fd7fb4b595d05aee494aa28a0">&#9670;&#160;</a></span>PIN_LM35</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_LM35 = A0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LM35: temperatura radiante y respaldo del DHT11. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00245">245</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>.</p>
+
+</div>
+</div>
+<a id="ga82329b40568998edd846dee53fb60618" name="ga82329b40568998edd846dee53fb60618"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga82329b40568998edd846dee53fb60618">&#9670;&#160;</a></span>PIN_LDR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_LDR = A1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sensor de luz (fotorresistencia). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00246">246</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>.</p>
+
+</div>
+</div>
+<a id="gaa69d1558b83acb753380f9e0e561dfb4" name="gaa69d1558b83acb753380f9e0e561dfb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa69d1558b83acb753380f9e0e561dfb4">&#9670;&#160;</a></span>PIN_RFID_SDA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_RFID_SDA = 53</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>SDA (SS) del lector RC522. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00247">247</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="group__objetos.html#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID()</a>.</p>
+
+</div>
+</div>
+<a id="ga2d9646f01546e3e847b61d63e0a7777d" name="ga2d9646f01546e3e847b61d63e0a7777d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2d9646f01546e3e847b61d63e0a7777d">&#9670;&#160;</a></span>PIN_RFID_RST</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int PIN_RFID_RST = 49</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>RST del lector RC522. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00248">248</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="group__objetos.html#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID()</a>.</p>
+
+</div>
+</div>
+<a id="ga026e85f2fc65b01fecf118f36b493f5b" name="ga026e85f2fc65b01fecf118f36b493f5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga026e85f2fc65b01fecf118f36b493f5b">&#9670;&#160;</a></span>CALIBRAR_HALL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const bool CALIBRAR_HALL = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true: al encender, el nivel que tenga el sensor Hall se toma como "puerta
+cerrada". </p>
+<p>Por eso hay que encender la placa con el imán pegado al sensor. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00252">252</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+
+</div>
+</div>
+<a id="gac46678b7a3ea4ee84eee91d6157cd4fe" name="gac46678b7a3ea4ee84eee91d6157cd4fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac46678b7a3ea4ee84eee91d6157cd4fe">&#9670;&#160;</a></span>hallPuertaCerrada</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int hallPuertaCerrada = HIGH</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nivel del Hall con la puerta cerrada (se mide en <a class="el" href="group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Inicialización del sistema.">setup()</a>). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00253">253</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00488">TIMER1_COMPB_vect()</a>.</p>
+
+</div>
+</div>
+<a id="ga3094a5b3c922db30559ccbcbb5668870" name="ga3094a5b3c922db30559ccbcbb5668870"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3094a5b3c922db30559ccbcbb5668870">&#9670;&#160;</a></span>TIEMPO_ANTIREBOTE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long TIEMPO_ANTIREBOTE = 50</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ms que debe durar un cambio del Hall para contarlo </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00254">254</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00488">TIMER1_COMPB_vect()</a>.</p>
+
+</div>
+</div>
+<a id="ga1c6da1b5a5008631c5c26ac323b59e19" name="ga1c6da1b5a5008631c5c26ac323b59e19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1c6da1b5a5008631c5c26ac323b59e19">&#9670;&#160;</a></span>RELE_ENCENDIDO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int RELE_ENCENDIDO = HIGH</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nivel que enciende el relé. </p>
+<p>Los módulos azules suelen activarse con LOW y el relé Keyes con HIGH. Si el ventilador hace lo contrario, cambie este valor. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00258">258</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a>.</p>
+
+</div>
+</div>
+<a id="ga2a84f911cce707970265886564f86348" name="ga2a84f911cce707970265886564f86348"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2a84f911cce707970265886564f86348">&#9670;&#160;</a></span>RELE_APAGADO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int RELE_APAGADO = (<a class="el" href="#ga1c6da1b5a5008631c5c26ac323b59e19">RELE_ENCENDIDO</a> == HIGH) ? LOW : HIGH</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nivel que apaga el relé </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00259">259</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a>.</p>
+
+</div>
+</div>
+<a id="ga1a6756c68263a2f25d2992f6a66cf9fa" name="ga1a6756c68263a2f25d2992f6a66cf9fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1a6756c68263a2f25d2992f6a66cf9fa">&#9670;&#160;</a></span>USAR_SENSOR_PUERTA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const bool USAR_SENSOR_PUERTA = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>false si NO hay sensor Hall conectado (o para pruebas): la puerta se considera siempre cerrada y sí se climatiza. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00263">263</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00657">puertaEstaAbierta()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado el <span class="timestamp"></span> para Control de acceso y confort termico por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+
+digraph Estados {
+  rankdir=LR; compound=true; newrank=true; nodesep=0.5; ranksep=1.0;
+  node [shape=ellipse, fontname=Helvetica, fontsize=10];
+  edge [fontname=Helvetica, fontsize=8];
+  subgraph cluster_vig { label="Puerta vigilada: si se abre, ALARMA por intrusión"; style="dashed,rounded"; color="#b85450"; fontcolor="#b85450";
+    T [label="ESPERANDO_TARJETA"]; C [label="ESPERANDO_CLAVE"]; B [label="BLOQUEADO"]; }
+  subgraph cluster_ses { label="Sesión iniciada: la tecla D cierra la sesión"; style="dashed,rounded"; color="#555555";
+    M [label="MONITOREO"]; V [label="VENTILADOR_ACTIVO"]; S [label="SERVO_ACTIVO"]; }
+  A [label="ALARMA"]; RT [label="REGISTRO_TARJETA"]; RC [label="REGISTRO_CLAVE"];
+  BU [label="BORRAR_USUARIO"]; CC [label="CAMBIAR_CLAVE"];
+  { rank=same; C; B; } { rank=same; V; S; } { rank=same; RT; RC; BU; CC; }
+  T -> T [label="tarjeta no autorizada"];
+  T -> C [label="tarjeta registrada"];
+  C -> M [label="clave correcta"];
+  C -> B [label="3 claves incorrectas"];
+  C -> T [label="tecla D"];
+  B -> T [label="pasan 30 s"];
+  M -> V [label="PMV > 0.3 (servo +90°)"];
+  M -> S [label="PMV < -0.3 (servo -90°)"];
+  V -> M [label="PMV <= 0.3 (servo 0°)"];
+  S -> M [label="PMV >= -0.3 (servo 0°)"];
+  M -> RT [label="tecla A (admin)"];
+  RT -> RC [label="tarjeta nueva"];
+  RT -> M [label="tecla D"];
+  RC -> M [label="clave guardada o D"];
+  M -> BU [label="tecla B (admin)"];
+  BU -> M [label="borrado o D"];
+  M -> CC [label="tecla C (admin)"];
+  CC -> M [label="clave cambiada o D"];
+  M -> T [ltail=cluster_ses, label="tecla D", constraint=false];
+  edge [color="#b85450", fontcolor="#b85450"];
+  B -> A [ltail=cluster_vig, label="intrusión (Hall)"];
+  M -> A [label="3 lecturas > 30 °C"];
+  V -> A [label="3 lecturas > 30 °C"];
+  A -> T [label="tecla #, o sola a los 3 s (intrusión)"];
+  A -> B [label="si interrumpió un bloqueo", constraint=false];
+}

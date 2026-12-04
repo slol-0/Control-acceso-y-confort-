@@ -1,0 +1,502 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Referencia del archivo confort_termicoFinal.ino</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico<span id="projectnumber">&#160;8.0</span>
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('confort__termico_final_8ino.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo confort_termicoFinal.ino</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Control de acceso (RFID + clave) y confort térmico (PMV, ISO 7730) con Arduino Mega 2560.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &lt;StateMachineLib.h&gt;</code><br />
+<code>#include &lt;AsyncTaskLib.h&gt;</code><br />
+<code>#include &lt;SPI.h&gt;</code><br />
+<code>#include &lt;MFRC522.h&gt;</code><br />
+<code>#include &lt;Keypad.h&gt;</code><br />
+<code>#include &lt;Adafruit_LiquidCrystal.h&gt;</code><br />
+<code>#include &lt;LiquidMenu.h&gt;</code><br />
+<code>#include &lt;DHT.h&gt;</code><br />
+<code>#include &lt;Servo.h&gt;</code><br />
+<code>#include &lt;EEPROM.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en confort_termicoFinal.ino:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 0 --></div>
+</div>
+</div>
+<p><a href="confort__termico_final_8ino_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Clases</h2></td></tr>
+<tr class="memitem:Usuario" id="r_Usuario"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_usuario.html">Usuario</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Datos de un usuario, tal como se guardan en la EEPROM.  <a href="struct_usuario.html#details">Más...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumeraciones</h2></td></tr>
+<tr class="memitem:ga9d4630b1e0c310d9b8c562abd8114c49" id="r_ga9d4630b1e0c310d9b8c562abd8114c49"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> { <br />
+&#160;&#160;<a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2">ESPERANDO_TARJETA</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a71b7b0e9dd871e96acaab7bbb89aecde">ESPERANDO_CLAVE</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49aad90541d9b9b8164c462ce195e615934">BLOQUEADO</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a73f026fdaa2fb5afef6db7de3e16038c">MONITOREO</a>
+, <br />
+&#160;&#160;<a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a074349c9e60d68fa3f5a29ff3c91194c">ALARMA</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a79a3310658351d899e32218f25be9210">VENTILADOR_ACTIVO</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a2fa0fbd311679af6e132bf0968ec4f7f">SERVO_ACTIVO</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49aa577a6fa08773faaf9a68475490561e9">REGISTRO_TARJETA</a>
+, <br />
+&#160;&#160;<a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a7285cce90e4029afcad5fbd637d5f21f">REGISTRO_CLAVE</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49aab4a8870a2c08220e74f9d2de694c26b">BORRAR_USUARIO</a>
+, <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a6caa47bfabd9c12c0ce6390a7260b7d4">CAMBIAR_CLAVE</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ga9d4630b1e0c310d9b8c562abd8114c49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estados del sistema.  <a href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Más...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:ga3bc088548d533d237d744850034193c8" id="r_ga3bc088548d533d237d744850034193c8"><td class="memItemLeft">DHT&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga3bc088548d533d237d744850034193c8">sensorDHT11</a> (<a class="el" href="group__config.html#gac301404348b796d761fba65802fcb32e">PIN_DHT11</a>, DHT11)</td></tr>
+<tr class="memdesc:ga3bc088548d533d237d744850034193c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">DHT11 (librería DHT de Adafruit).  <br /></td></tr>
+<tr class="memitem:gaba487de7b03bbc3675bd1c93468f38c3" id="r_gaba487de7b03bbc3675bd1c93468f38c3"><td class="memItemLeft">MFRC522&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gaba487de7b03bbc3675bd1c93468f38c3">lectorRFID</a> (<a class="el" href="group__config.html#gaa69d1558b83acb753380f9e0e561dfb4">PIN_RFID_SDA</a>, <a class="el" href="group__config.html#ga2d9646f01546e3e847b61d63e0a7777d">PIN_RFID_RST</a>)</td></tr>
+<tr class="memdesc:gaba487de7b03bbc3675bd1c93468f38c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lector RFID RC522.  <br /></td></tr>
+<tr class="memitem:ga900afe7f7a79a8e88b522319be8e4f27" id="r_ga900afe7f7a79a8e88b522319be8e4f27"><td class="memItemLeft">Adafruit_LiquidCrystal&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga900afe7f7a79a8e88b522319be8e4f27">pantalla</a> (12, 11, 5, 4, 3, 2)</td></tr>
+<tr class="memdesc:ga900afe7f7a79a8e88b522319be8e4f27"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD 16x2: RS, E, D4, D5, D6, D7.  <br /></td></tr>
+<tr class="memitem:ga755e007f529b41f1c9568d519c86589e" id="r_ga755e007f529b41f1c9568d519c86589e"><td class="memItemLeft">LiquidLine&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga755e007f529b41f1c9568d519c86589e">lineaSuperior</a> (0, 0, <a class="el" href="group__objetos.html#gacc479275c64c51842f6b72438287862a">textoLinea1</a>)</td></tr>
+<tr class="memdesc:ga755e007f529b41f1c9568d519c86589e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fila 1 del LCD (LiquidMenu).  <br /></td></tr>
+<tr class="memitem:gaeb1e6d7f414f6598c3daaae6fadb0bef" id="r_gaeb1e6d7f414f6598c3daaae6fadb0bef"><td class="memItemLeft">LiquidLine&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior</a> (0, 1, <a class="el" href="group__objetos.html#ga6edf20034b2a9ccf28e12e574cf08e33">textoLinea2</a>)</td></tr>
+<tr class="memdesc:gaeb1e6d7f414f6598c3daaae6fadb0bef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fila 2 del LCD (LiquidMenu).  <br /></td></tr>
+<tr class="memitem:ga822ed44b9259aea5aacb58d1e1a6bab2" id="r_ga822ed44b9259aea5aacb58d1e1a6bab2"><td class="memItemLeft">LiquidScreen&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto</a> (<a class="el" href="group__objetos.html#ga755e007f529b41f1c9568d519c86589e">lineaSuperior</a>, <a class="el" href="group__objetos.html#gaeb1e6d7f414f6598c3daaae6fadb0bef">lineaInferior</a>)</td></tr>
+<tr class="memdesc:ga822ed44b9259aea5aacb58d1e1a6bab2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pantalla de dos líneas.  <br /></td></tr>
+<tr class="memitem:gae901f7008adeb1f1bb91470f48ff2e64" id="r_gae901f7008adeb1f1bb91470f48ff2e64"><td class="memItemLeft">LiquidMenu&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gae901f7008adeb1f1bb91470f48ff2e64">menu</a> (<a class="el" href="group__objetos.html#ga900afe7f7a79a8e88b522319be8e4f27">pantalla</a>, <a class="el" href="group__objetos.html#ga822ed44b9259aea5aacb58d1e1a6bab2">pantallaTexto</a>)</td></tr>
+<tr class="memdesc:gae901f7008adeb1f1bb91470f48ff2e64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Menú que dibuja la pantalla en el LCD.  <br /></td></tr>
+<tr class="memitem:ga0ba228f46234c3612d27226c927ff212" id="r_ga0ba228f46234c3612d27226c927ff212"><td class="memItemLeft">StateMachine&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga0ba228f46234c3612d27226c927ff212">maquina</a> (<a class="el" href="group__estados.html#gaa6c08117023a57c98687b1b19151cf84">NUM_ESTADOS</a>, <a class="el" href="group__estados.html#gad3d5e895c0adb225aa5c8b23f1c1ce9c">NUM_TRANSICIONES</a>)</td></tr>
+<tr class="memdesc:ga0ba228f46234c3612d27226c927ff212"><td class="mdescLeft">&#160;</td><td class="mdescRight">Máquina de estados (StateMachineLib).  <br /></td></tr>
+<tr class="memitem:gabcc7f8aa8b17ff603c791672861f9e41" id="r_gabcc7f8aa8b17ff603c791672861f9e41"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#gabcc7f8aa8b17ff603c791672861f9e41">tareaSensores</a> ()</td></tr>
+<tr class="memdesc:gabcc7f8aa8b17ff603c791672861f9e41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea <a class="el" href="group__tareas.html#ga4b18bf3bcbfaef0da0ce8a86a9fae129" title="Leer sensores y calcular el PMV (cada 1 s, periódica).">asyncSensores</a>: lee los sensores cada <a class="el" href="group__estados.html#ga279f83a40c9eda1c6052441cab3ad104" title="PMV cada 1 s (DHT11 cada 2 s).">TIEMPO_ENTRE_LECTURAS</a> ms.  <br /></td></tr>
+<tr class="memitem:ga679395620e3204ea13a386ced0e740d0" id="r_ga679395620e3204ea13a386ced0e740d0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga679395620e3204ea13a386ced0e740d0">cambiarParpadeo</a> ()</td></tr>
+<tr class="memdesc:ga679395620e3204ea13a386ced0e740d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea <a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823" title="Cambiar el LED que parpadea (cada 250 a 500 ms, periódica).">asyncParpadeo</a>: cambia el LED que parpadea.  <br /></td></tr>
+<tr class="memitem:ga3f5fb637b779a8fbd6c26abf352cad10" id="r_ga3f5fb637b779a8fbd6c26abf352cad10"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga3f5fb637b779a8fbd6c26abf352cad10">finMensaje</a> ()</td></tr>
+<tr class="memdesc:ga3f5fb637b779a8fbd6c26abf352cad10"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea <a class="el" href="group__tareas.html#ga851578fbf296686ab4df5720315cc236" title="Quitar el mensaje temporal del LCD (una vez).">asyncMensaje</a>: quita el mensaje temporal.  <br /></td></tr>
+<tr class="memitem:ga7cac49281a8843dd72c0deb011ed448a" id="r_ga7cac49281a8843dd72c0deb011ed448a"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga7cac49281a8843dd72c0deb011ed448a">soltarServo</a> ()</td></tr>
+<tr class="memdesc:ga7cac49281a8843dd72c0deb011ed448a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea <a class="el" href="group__tareas.html#gacd9713151c058d4a57f6ae40c2e40025" title="Soltar el servo después de moverlo (una vez).">asyncServo</a>: suelta el servo (detach) después de moverlo.  <br /></td></tr>
+<tr class="memitem:ga20f4b1efe34af9fe25f492089e112c76" id="r_ga20f4b1efe34af9fe25f492089e112c76"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga20f4b1efe34af9fe25f492089e112c76">finPruebaRele</a> ()</td></tr>
+<tr class="memdesc:ga20f4b1efe34af9fe25f492089e112c76"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea <a class="el" href="group__tareas.html#gafc2bfcc3af1d941f9db1331aa7348ab5" title="Terminar la prueba del relé al encender (una vez).">asyncPruebaRele</a>: apaga el ventilador a los 2 s de encender.  <br /></td></tr>
+<tr class="memitem:ga4b18bf3bcbfaef0da0ce8a86a9fae129" id="r_ga4b18bf3bcbfaef0da0ce8a86a9fae129"><td class="memItemLeft">AsyncTask&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga4b18bf3bcbfaef0da0ce8a86a9fae129">asyncSensores</a> (1000, true, <a class="el" href="group__tareas.html#gabcc7f8aa8b17ff603c791672861f9e41">tareaSensores</a>)</td></tr>
+<tr class="memdesc:ga4b18bf3bcbfaef0da0ce8a86a9fae129"><td class="mdescLeft">&#160;</td><td class="mdescRight">Leer sensores y calcular el PMV (cada 1 s, periódica).  <br /></td></tr>
+<tr class="memitem:ga36f77ff60c9da1ace41a3e91b60c2823" id="r_ga36f77ff60c9da1ace41a3e91b60c2823"><td class="memItemLeft">AsyncTask&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823">asyncParpadeo</a> (500, true, <a class="el" href="group__tareas.html#ga679395620e3204ea13a386ced0e740d0">cambiarParpadeo</a>)</td></tr>
+<tr class="memdesc:ga36f77ff60c9da1ace41a3e91b60c2823"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambiar el LED que parpadea (cada 250 a 500 ms, periódica).  <br /></td></tr>
+<tr class="memitem:ga851578fbf296686ab4df5720315cc236" id="r_ga851578fbf296686ab4df5720315cc236"><td class="memItemLeft">AsyncTask&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga851578fbf296686ab4df5720315cc236">asyncMensaje</a> (2000, false, <a class="el" href="group__tareas.html#ga3f5fb637b779a8fbd6c26abf352cad10">finMensaje</a>)</td></tr>
+<tr class="memdesc:ga851578fbf296686ab4df5720315cc236"><td class="mdescLeft">&#160;</td><td class="mdescRight">Quitar el mensaje temporal del LCD (una vez).  <br /></td></tr>
+<tr class="memitem:gacd9713151c058d4a57f6ae40c2e40025" id="r_gacd9713151c058d4a57f6ae40c2e40025"><td class="memItemLeft">AsyncTask&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#gacd9713151c058d4a57f6ae40c2e40025">asyncServo</a> (700, false, <a class="el" href="group__tareas.html#ga7cac49281a8843dd72c0deb011ed448a">soltarServo</a>)</td></tr>
+<tr class="memdesc:gacd9713151c058d4a57f6ae40c2e40025"><td class="mdescLeft">&#160;</td><td class="mdescRight">Soltar el servo después de moverlo (una vez).  <br /></td></tr>
+<tr class="memitem:gafc2bfcc3af1d941f9db1331aa7348ab5" id="r_gafc2bfcc3af1d941f9db1331aa7348ab5"><td class="memItemLeft">AsyncTask&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#gafc2bfcc3af1d941f9db1331aa7348ab5">asyncPruebaRele</a> (2000, false, <a class="el" href="group__tareas.html#ga20f4b1efe34af9fe25f492089e112c76">finPruebaRele</a>)</td></tr>
+<tr class="memdesc:gafc2bfcc3af1d941f9db1331aa7348ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Terminar la prueba del relé al encender (una vez).  <br /></td></tr>
+<tr class="memitem:gad9832a52805f0fb8e9bf15beccbec426" id="r_gad9832a52805f0fb8e9bf15beccbec426"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#gad9832a52805f0fb8e9bf15beccbec426">TIMER1_COMPB_vect</a> (void)</td></tr>
+<tr class="memdesc:gad9832a52805f0fb8e9bf15beccbec426"><td class="mdescLeft">&#160;</td><td class="mdescRight">Interrupción del Timer1 (comparación B), cada 1 ms.  <br /></td></tr>
+<tr class="memitem:ga2d92134cfd7596e534f3a280063dd8eb" id="r_ga2d92134cfd7596e534f3a280063dd8eb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga2d92134cfd7596e534f3a280063dd8eb">configurarTimer1</a> ()</td></tr>
+<tr class="memdesc:ga2d92134cfd7596e534f3a280063dd8eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Configura el Timer1 para interrumpir cada 1 ms (1 kHz).  <br /></td></tr>
+<tr class="memitem:ga281563e39b61b25fb4397060b143f91e" id="r_ga281563e39b61b25fb4397060b143f91e"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga281563e39b61b25fb4397060b143f91e">tiempoMs</a> ()</td></tr>
+<tr class="memdesc:ga281563e39b61b25fb4397060b143f91e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tiempo desde el arranque, contado por la interrupción (reemplaza a millis()).  <br /></td></tr>
+<tr class="memitem:ga56ace2f4f74f326093cc7dbb9cbe0492" id="r_ga56ace2f4f74f326093cc7dbb9cbe0492"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga56ace2f4f74f326093cc7dbb9cbe0492">iniciarTarea</a> (AsyncTask &amp;tarea, unsigned long periodo)</td></tr>
+<tr class="memdesc:ga56ace2f4f74f326093cc7dbb9cbe0492"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empieza (o reinicia) a contar una tarea con un periodo nuevo.  <br /></td></tr>
+<tr class="memitem:ga0974c8e392ebe0b72d89dff7bf2db0d2" id="r_ga0974c8e392ebe0b72d89dff7bf2db0d2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga0974c8e392ebe0b72d89dff7bf2db0d2">mostrar</a> (String linea1, String linea2)</td></tr>
+<tr class="memdesc:ga0974c8e392ebe0b72d89dff7bf2db0d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escribe dos líneas en el LCD (borra la pantalla antes).  <br /></td></tr>
+<tr class="memitem:ga3bf241ac6b29419fd40be15c76ffc778" id="r_ga3bf241ac6b29419fd40be15c76ffc778"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga3bf241ac6b29419fd40be15c76ffc778">mostrarMensaje</a> (String linea1, String linea2, unsigned long milisegundos)</td></tr>
+<tr class="memdesc:ga3bf241ac6b29419fd40be15c76ffc778"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra un mensaje temporal.  <br /></td></tr>
+<tr class="memitem:gaf751ab5ae966a4bb693b7bfc9a345d95" id="r_gaf751ab5ae966a4bb693b7bfc9a345d95"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#gaf751ab5ae966a4bb693b7bfc9a345d95">apagarTodo</a> ()</td></tr>
+<tr class="memdesc:gaf751ab5ae966a4bb693b7bfc9a345d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apaga los LED, el buzzer, el ventilador y el parpadeo.  <br /></td></tr>
+<tr class="memitem:ga267d74c2cf3e5154e48f0ed6118221ad" id="r_ga267d74c2cf3e5154e48f0ed6118221ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga267d74c2cf3e5154e48f0ed6118221ad">empezarParpadeo</a> (int led, unsigned long intervalo)</td></tr>
+<tr class="memdesc:ga267d74c2cf3e5154e48f0ed6118221ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empieza a parpadear un LED: programa la tarea <a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823" title="Cambiar el LED que parpadea (cada 250 a 500 ms, periódica).">asyncParpadeo</a>.  <br /></td></tr>
+<tr class="memitem:ga05d2b627eff9fbfa3718946f2a510cfe" id="r_ga05d2b627eff9fbfa3718946f2a510cfe"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga05d2b627eff9fbfa3718946f2a510cfe">informarCambioPuerta</a> ()</td></tr>
+<tr class="memdesc:ga05d2b627eff9fbfa3718946f2a510cfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Informa por el monitor serie cada cambio de la puerta.  <br /></td></tr>
+<tr class="memitem:gaca8e5f465221fce17f8608296c252579" id="r_gaca8e5f465221fce17f8608296c252579"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#gaca8e5f465221fce17f8608296c252579">puertaEstaAbierta</a> ()</td></tr>
+<tr class="memdesc:gaca8e5f465221fce17f8608296c252579"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica si la puerta está abierta (el imán se alejó del sensor Hall).  <br /></td></tr>
+<tr class="memitem:ga94d6a029db9a8b9f8accd135a138a109" id="r_ga94d6a029db9a8b9f8accd135a138a109"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga94d6a029db9a8b9f8accd135a138a109">ventilador</a> (bool encendido)</td></tr>
+<tr class="memdesc:ga94d6a029db9a8b9f8accd135a138a109"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enciende o apaga el ventilador por el relé.  <br /></td></tr>
+<tr class="memitem:gaf2b2a035c7645cd221b12409b7a81001" id="r_gaf2b2a035c7645cd221b12409b7a81001"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#gaf2b2a035c7645cd221b12409b7a81001">moverServo</a> (int posicion)</td></tr>
+<tr class="memdesc:gaf2b2a035c7645cd221b12409b7a81001"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mueve el servo del clima a una posición y programa soltarlo.  <br /></td></tr>
+<tr class="memitem:ga78d330f1d60be8a0fd18d5b0f541a926" id="r_ga78d330f1d60be8a0fd18d5b0f541a926"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga78d330f1d60be8a0fd18d5b0f541a926">calcularPMV</a> (float ta, float tr, float hum)</td></tr>
+<tr class="memdesc:ga78d330f1d60be8a0fd18d5b0f541a926"><td class="mdescLeft">&#160;</td><td class="mdescRight">Voto medio previsto (PMV) con el modelo de Fanger de la norma ISO 7730.  <br /></td></tr>
+<tr class="memitem:ga6488153c8ee9b1f1a7ef5db4ff81ca88" id="r_ga6488153c8ee9b1f1a7ef5db4ff81ca88"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga6488153c8ee9b1f1a7ef5db4ff81ca88">leerSensores</a> ()</td></tr>
+<tr class="memdesc:ga6488153c8ee9b1f1a7ef5db4ff81ca88"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lee los sensores, calcula el PMV y actualiza la pantalla.  <br /></td></tr>
+<tr class="memitem:gac414a96e8e93b036dd175a0855084e96" id="r_gac414a96e8e93b036dd175a0855084e96"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gac414a96e8e93b036dd175a0855084e96">segundosDeBloqueo</a> ()</td></tr>
+<tr class="memdesc:gac414a96e8e93b036dd175a0855084e96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Segundos que faltan para terminar el bloqueo.  <br /></td></tr>
+<tr class="memitem:ga655638d68a53b02b4bf182698dee5381" id="r_ga655638d68a53b02b4bf182698dee5381"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga655638d68a53b02b4bf182698dee5381">revisarIntrusion</a> ()</td></tr>
+<tr class="memdesc:ga655638d68a53b02b4bf182698dee5381"><td class="mdescLeft">&#160;</td><td class="mdescRight">Revisa si hubo intrusión: la puerta se abrió sin tarjeta y clave.  <br /></td></tr>
+<tr class="memitem:ga676f3ab9d70c5804f0bddb66d15c6cd3" id="r_ga676f3ab9d70c5804f0bddb66d15c6cd3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga676f3ab9d70c5804f0bddb66d15c6cd3">dibujarAlarma</a> ()</td></tr>
+<tr class="memdesc:ga676f3ab9d70c5804f0bddb66d15c6cd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dibuja la pantalla de alarma.  <br /></td></tr>
+<tr class="memitem:gad67c59a56d6b9b65aba7c63eac8d579e" id="r_gad67c59a56d6b9b65aba7c63eac8d579e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gad67c59a56d6b9b65aba7c63eac8d579e">borrarUsuario</a> (int i)</td></tr>
+<tr class="memdesc:gad67c59a56d6b9b65aba7c63eac8d579e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borra un usuario: corre los siguientes una posición y guarda la EEPROM.  <br /></td></tr>
+<tr class="memitem:gaf23039fbd3d7f8562536deb82c383f7e" id="r_gaf23039fbd3d7f8562536deb82c383f7e"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gaf23039fbd3d7f8562536deb82c383f7e">nombreLibre</a> ()</td></tr>
+<tr class="memdesc:gaf23039fbd3d7f8562536deb82c383f7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca un nombre "Usuario N" que no esté en uso.  <br /></td></tr>
+<tr class="memitem:gaa245deec6a8dc3924cf2d6b6378fb3bb" id="r_gaa245deec6a8dc3924cf2d6b6378fb3bb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gaa245deec6a8dc3924cf2d6b6378fb3bb">entrarAlEstado</a> (<a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> nuevo)</td></tr>
+<tr class="memdesc:gaa245deec6a8dc3924cf2d6b6378fb3bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acciones que se hacen una sola vez al llegar a un estado.  <br /></td></tr>
+<tr class="memitem:ga930bbbcdbdbc70123576eed4a8026d95" id="r_ga930bbbcdbdbc70123576eed4a8026d95"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga930bbbcdbdbc70123576eed4a8026d95">salirDelEstado</a> (<a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> viejo)</td></tr>
+<tr class="memdesc:ga930bbbcdbdbc70123576eed4a8026d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acciones que deshacen lo del estado al salir de él.  <br /></td></tr>
+<tr class="memitem:ga218f0442a8fd2f3026321b6ea132ed99" id="r_ga218f0442a8fd2f3026321b6ea132ed99"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga218f0442a8fd2f3026321b6ea132ed99">entrar</a> (<a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> nuevo)</td></tr>
+<tr class="memdesc:ga218f0442a8fd2f3026321b6ea132ed99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acción de entrada común a todos los estados (la llama la máquina).  <br /></td></tr>
+<tr class="memitem:ga6e0dfc18e75e563feef212c2bcbbe135" id="r_ga6e0dfc18e75e563feef212c2bcbbe135"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga6e0dfc18e75e563feef212c2bcbbe135">configurarMaquina</a> ()</td></tr>
+<tr class="memdesc:ga6e0dfc18e75e563feef212c2bcbbe135"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra en <a class="el" href="group__estados.html#ga0ba228f46234c3612d27226c927ff212" title="Máquina de estados (StateMachineLib).">maquina</a> las transiciones y las acciones de entrada y salida.  <br /></td></tr>
+<tr class="memitem:ga936a3d57997e1fe65903ba9917462c94" id="r_ga936a3d57997e1fe65903ba9917462c94"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga936a3d57997e1fe65903ba9917462c94">cambiarEstado</a> (<a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> nuevo)</td></tr>
+<tr class="memdesc:ga936a3d57997e1fe65903ba9917462c94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambia de estado a través de la máquina de estados.  <br /></td></tr>
+<tr class="memitem:ga15b5b2a74ac02a29cb90beb6119fac2d" id="r_ga15b5b2a74ac02a29cb90beb6119fac2d"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga15b5b2a74ac02a29cb90beb6119fac2d">leerUidComoTexto</a> ()</td></tr>
+<tr class="memdesc:ga15b5b2a74ac02a29cb90beb6119fac2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convierte el UID de la tarjeta leída a texto hexadecimal en mayúsculas.  <br /></td></tr>
+<tr class="memitem:ga6e7b27228b0685a96d9331beaccc029c" id="r_ga6e7b27228b0685a96d9331beaccc029c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga6e7b27228b0685a96d9331beaccc029c">buscarUsuario</a> (String uid)</td></tr>
+<tr class="memdesc:ga6e7b27228b0685a96d9331beaccc029c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca un usuario por el UID de su tarjeta.  <br /></td></tr>
+<tr class="memitem:ga31bea9459bfc51a38b15bfcdcbaba209" id="r_ga31bea9459bfc51a38b15bfcdcbaba209"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga31bea9459bfc51a38b15bfcdcbaba209">direccionUsuario</a> (int i)</td></tr>
+<tr class="memdesc:ga31bea9459bfc51a38b15bfcdcbaba209"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dirección de la EEPROM donde empieza un usuario.  <br /></td></tr>
+<tr class="memitem:ga56a7a79ad27ad4eab266b3a14c7ed1c0" id="r_ga56a7a79ad27ad4eab266b3a14c7ed1c0"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga56a7a79ad27ad4eab266b3a14c7ed1c0">cargarUsuarios</a> ()</td></tr>
+<tr class="memdesc:ga56a7a79ad27ad4eab266b3a14c7ed1c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Carga los usuarios de la EEPROM a la RAM (se llama en <a class="el" href="group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Inicialización del sistema.">setup()</a>).  <br /></td></tr>
+<tr class="memitem:ga958861cbcd50f4f33e55f03a2c26cd5e" id="r_ga958861cbcd50f4f33e55f03a2c26cd5e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga958861cbcd50f4f33e55f03a2c26cd5e">guardarUsuarioNuevo</a> (String uid, String clave)</td></tr>
+<tr class="memdesc:ga958861cbcd50f4f33e55f03a2c26cd5e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Agrega un usuario nuevo y lo guarda en la EEPROM.  <br /></td></tr>
+<tr class="memitem:gaf1fec0ef6d4ad9cabbfd4bea443ae0dd" id="r_gaf1fec0ef6d4ad9cabbfd4bea443ae0dd"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#gaf1fec0ef6d4ad9cabbfd4bea443ae0dd">procesarTeclaClave</a> (char tecla, String titulo)</td></tr>
+<tr class="memdesc:gaf1fec0ef6d4ad9cabbfd4bea443ae0dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maneja una tecla mientras se escribe una clave.  <br /></td></tr>
+<tr class="memitem:ga1b76f9f8c75de7a146d6f37ef1fafd1d" id="r_ga1b76f9f8c75de7a146d6f37ef1fafd1d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga1b76f9f8c75de7a146d6f37ef1fafd1d">atenderEsperandoTarjeta</a> ()</td></tr>
+<tr class="memdesc:ga1b76f9f8c75de7a146d6f37ef1fafd1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">ESPERANDO_TARJETA: vigila la puerta y lee el RFID.  <br /></td></tr>
+<tr class="memitem:ga484bd486e325d93aa0a72bed98d33ef8" id="r_ga484bd486e325d93aa0a72bed98d33ef8"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga484bd486e325d93aa0a72bed98d33ef8">atenderEsperandoClave</a> ()</td></tr>
+<tr class="memdesc:ga484bd486e325d93aa0a72bed98d33ef8"><td class="mdescLeft">&#160;</td><td class="mdescRight">ESPERANDO_CLAVE: segundo factor de acceso.  <br /></td></tr>
+<tr class="memitem:gaf1a8eff29ffe6724b9754055c20eeb04" id="r_gaf1a8eff29ffe6724b9754055c20eeb04"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#gaf1a8eff29ffe6724b9754055c20eeb04">atenderRegistroTarjeta</a> ()</td></tr>
+<tr class="memdesc:gaf1a8eff29ffe6724b9754055c20eeb04"><td class="mdescLeft">&#160;</td><td class="mdescRight">REGISTRO_TARJETA: espera la tarjeta nueva (solo administrador).  <br /></td></tr>
+<tr class="memitem:gae95aa97a2dcbc2378c2c170b0be2b551" id="r_gae95aa97a2dcbc2378c2c170b0be2b551"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#gae95aa97a2dcbc2378c2c170b0be2b551">atenderRegistroClave</a> ()</td></tr>
+<tr class="memdesc:gae95aa97a2dcbc2378c2c170b0be2b551"><td class="mdescLeft">&#160;</td><td class="mdescRight">REGISTRO_CLAVE: pide la clave de 4 dígitos del usuario nuevo.  <br /></td></tr>
+<tr class="memitem:ga47076baa0dfdd9802792459a115151e2" id="r_ga47076baa0dfdd9802792459a115151e2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga47076baa0dfdd9802792459a115151e2">procesarTeclaNumero</a> (char tecla, String titulo, String rango)</td></tr>
+<tr class="memdesc:ga47076baa0dfdd9802792459a115151e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maneja una tecla mientras se escribe un número de usuario.  <br /></td></tr>
+<tr class="memitem:ga965005ba633812ddcde7b0909052b560" id="r_ga965005ba633812ddcde7b0909052b560"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga965005ba633812ddcde7b0909052b560">atenderBorrarUsuario</a> ()</td></tr>
+<tr class="memdesc:ga965005ba633812ddcde7b0909052b560"><td class="mdescLeft">&#160;</td><td class="mdescRight">BORRAR_USUARIO: el administrador borra un usuario.  <br /></td></tr>
+<tr class="memitem:ga940337317a1b982442ffa70429c027ff" id="r_ga940337317a1b982442ffa70429c027ff"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga940337317a1b982442ffa70429c027ff">atenderCambiarClave</a> ()</td></tr>
+<tr class="memdesc:ga940337317a1b982442ffa70429c027ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">CAMBIAR_CLAVE: el administrador cambia la clave de un usuario.  <br /></td></tr>
+<tr class="memitem:ga2551235febcded6906d24cef4cf0ed25" id="r_ga2551235febcded6906d24cef4cf0ed25"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga2551235febcded6906d24cef4cf0ed25">atenderBloqueado</a> ()</td></tr>
+<tr class="memdesc:ga2551235febcded6906d24cef4cf0ed25"><td class="mdescLeft">&#160;</td><td class="mdescRight">BLOQUEADO: espera 30 s con cuenta regresiva y vigila la puerta.  <br /></td></tr>
+<tr class="memitem:gad1d1be26a6b28705d470b00340c37598" id="r_gad1d1be26a6b28705d470b00340c37598"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#gad1d1be26a6b28705d470b00340c37598">atenderMonitoreo</a> ()</td></tr>
+<tr class="memdesc:gad1d1be26a6b28705d470b00340c37598"><td class="mdescLeft">&#160;</td><td class="mdescRight">MONITOREO: decide qué hacer con cada lectura nueva de los sensores.  <br /></td></tr>
+<tr class="memitem:ga94a5293641c80b4fa436f768e861a783" id="r_ga94a5293641c80b4fa436f768e861a783"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga94a5293641c80b4fa436f768e861a783">segundosDeAlarma</a> ()</td></tr>
+<tr class="memdesc:ga94a5293641c80b4fa436f768e861a783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Segundos que le faltan a la alarma de intrusión para quitarse sola.  <br /></td></tr>
+<tr class="memitem:ga204f0ac84e007155ee583a6865407a4c" id="r_ga204f0ac84e007155ee583a6865407a4c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga204f0ac84e007155ee583a6865407a4c">terminarAlarma</a> (bool automatica)</td></tr>
+<tr class="memdesc:ga204f0ac84e007155ee583a6865407a4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Termina la alarma y avisa en pantalla cómo se quitó.  <br /></td></tr>
+<tr class="memitem:ga55d7199f7824bda63511c651d4b6bfa1" id="r_ga55d7199f7824bda63511c651d4b6bfa1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga55d7199f7824bda63511c651d4b6bfa1">atenderAlarma</a> ()</td></tr>
+<tr class="memdesc:ga55d7199f7824bda63511c651d4b6bfa1"><td class="mdescLeft">&#160;</td><td class="mdescRight">ALARMA: cuenta regresiva y salida.  <br /></td></tr>
+<tr class="memitem:ga58598da2371f37a8b26e0b19f7dcef62" id="r_ga58598da2371f37a8b26e0b19f7dcef62"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga58598da2371f37a8b26e0b19f7dcef62">atenderVentilador</a> ()</td></tr>
+<tr class="memdesc:ga58598da2371f37a8b26e0b19f7dcef62"><td class="mdescLeft">&#160;</td><td class="mdescRight">VENTILADOR_ACTIVO: ventilador encendido y rejilla a +90° mientras el PMV siga alto.  <br /></td></tr>
+<tr class="memitem:ga85ecd1858a493e9e2130180aa3650975" id="r_ga85ecd1858a493e9e2130180aa3650975"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__acciones.html#ga85ecd1858a493e9e2130180aa3650975">atenderServo</a> ()</td></tr>
+<tr class="memdesc:ga85ecd1858a493e9e2130180aa3650975"><td class="mdescLeft">&#160;</td><td class="mdescRight">SERVO_ACTIVO: rejilla a -90° mientras siga el frío.  <br /></td></tr>
+<tr class="memitem:gaa25e52b6e7d62baa0371457eb06f9826" id="r_gaa25e52b6e7d62baa0371457eb06f9826"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#gaa25e52b6e7d62baa0371457eb06f9826">atenderTareas</a> ()</td></tr>
+<tr class="memdesc:gaa25e52b6e7d62baa0371457eb06f9826"><td class="mdescLeft">&#160;</td><td class="mdescRight">Despachador: actualiza cada AsyncTask y ejecuta las que ya se cumplieron.  <br /></td></tr>
+<tr class="memitem:ga4fc01d736fe50cf5b977f755b675f11d" id="r_ga4fc01d736fe50cf5b977f755b675f11d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d">setup</a> ()</td></tr>
+<tr class="memdesc:ga4fc01d736fe50cf5b977f755b675f11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicialización del sistema.  <br /></td></tr>
+<tr class="memitem:gafe461d27b9c48d5921c00d521181f12f" id="r_gafe461d27b9c48d5921c00d521181f12f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="group__principal.html#gafe461d27b9c48d5921c00d521181f12f">loop</a> ()</td></tr>
+<tr class="memdesc:gafe461d27b9c48d5921c00d521181f12f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ciclo principal, sin delay().  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:gad29a6f5074a504a10f29a6d86597dfe3" id="r_gad29a6f5074a504a10f29a6d86597dfe3"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gad29a6f5074a504a10f29a6d86597dfe3">LED_ROJO</a> = 24</td></tr>
+<tr class="memdesc:gad29a6f5074a504a10f29a6d86597dfe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB, color rojo.  <br /></td></tr>
+<tr class="memitem:gafecf5880854967ecd6ac5f81d038226e" id="r_gafecf5880854967ecd6ac5f81d038226e"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gafecf5880854967ecd6ac5f81d038226e">LED_VERDE</a> = 26</td></tr>
+<tr class="memdesc:gafecf5880854967ecd6ac5f81d038226e"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB, color verde.  <br /></td></tr>
+<tr class="memitem:gaaa703bd775a43499bc94ca89363ab6be" id="r_gaaa703bd775a43499bc94ca89363ab6be"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gaaa703bd775a43499bc94ca89363ab6be">LED_AZUL</a> = 28</td></tr>
+<tr class="memdesc:gaaa703bd775a43499bc94ca89363ab6be"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB, color azul.  <br /></td></tr>
+<tr class="memitem:ga8714e1300add0af7e078700fc8cc6a79" id="r_ga8714e1300add0af7e078700fc8cc6a79"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga8714e1300add0af7e078700fc8cc6a79">LED_ENCENDIDO</a> = HIGH</td></tr>
+<tr class="memdesc:ga8714e1300add0af7e078700fc8cc6a79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que enciende el LED.  <br /></td></tr>
+<tr class="memitem:gaa9fdf4686fd4da08330454c8525d92f5" id="r_gaa9fdf4686fd4da08330454c8525d92f5"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gaa9fdf4686fd4da08330454c8525d92f5">LED_APAGADO</a> = LOW</td></tr>
+<tr class="memdesc:gaa9fdf4686fd4da08330454c8525d92f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que apaga el LED.  <br /></td></tr>
+<tr class="memitem:ga1fff7633dc39404cb08cd14aca3fd183" id="r_ga1fff7633dc39404cb08cd14aca3fd183"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga1fff7633dc39404cb08cd14aca3fd183">PIN_BUZZER</a> = 23</td></tr>
+<tr class="memdesc:ga1fff7633dc39404cb08cd14aca3fd183"><td class="mdescLeft">&#160;</td><td class="mdescRight">Buzzer.  <br /></td></tr>
+<tr class="memitem:gafe4128cb9deeb9dba3010edc85658de2" id="r_gafe4128cb9deeb9dba3010edc85658de2"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gafe4128cb9deeb9dba3010edc85658de2">PIN_HALL</a> = 22</td></tr>
+<tr class="memdesc:gafe4128cb9deeb9dba3010edc85658de2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor Hall (salida D0 del módulo): puerta abierta o cerrada.  <br /></td></tr>
+<tr class="memitem:ga2e0598adaa629f8988ed34d52cea7231" id="r_ga2e0598adaa629f8988ed34d52cea7231"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga2e0598adaa629f8988ed34d52cea7231">PIN_RELE</a> = 25</td></tr>
+<tr class="memdesc:ga2e0598adaa629f8988ed34d52cea7231"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada IN del relé del ventilador.  <br /></td></tr>
+<tr class="memitem:gae1e0b317f35c61409381a32ea905ba67" id="r_gae1e0b317f35c61409381a32ea905ba67"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gae1e0b317f35c61409381a32ea905ba67">PIN_SERVO</a> = 8</td></tr>
+<tr class="memdesc:gae1e0b317f35c61409381a32ea905ba67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Señal del servo de la rejilla del clima.  <br /></td></tr>
+<tr class="memitem:gac301404348b796d761fba65802fcb32e" id="r_gac301404348b796d761fba65802fcb32e"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gac301404348b796d761fba65802fcb32e">PIN_DHT11</a> = 6</td></tr>
+<tr class="memdesc:gac301404348b796d761fba65802fcb32e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor de temperatura y humedad DHT11.  <br /></td></tr>
+<tr class="memitem:ga168c230fd7fb4b595d05aee494aa28a0" id="r_ga168c230fd7fb4b595d05aee494aa28a0"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga168c230fd7fb4b595d05aee494aa28a0">PIN_LM35</a> = A0</td></tr>
+<tr class="memdesc:ga168c230fd7fb4b595d05aee494aa28a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">LM35: temperatura radiante y respaldo del DHT11.  <br /></td></tr>
+<tr class="memitem:ga82329b40568998edd846dee53fb60618" id="r_ga82329b40568998edd846dee53fb60618"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga82329b40568998edd846dee53fb60618">PIN_LDR</a> = A1</td></tr>
+<tr class="memdesc:ga82329b40568998edd846dee53fb60618"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor de luz (fotorresistencia).  <br /></td></tr>
+<tr class="memitem:gaa69d1558b83acb753380f9e0e561dfb4" id="r_gaa69d1558b83acb753380f9e0e561dfb4"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gaa69d1558b83acb753380f9e0e561dfb4">PIN_RFID_SDA</a> = 53</td></tr>
+<tr class="memdesc:gaa69d1558b83acb753380f9e0e561dfb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">SDA (SS) del lector RC522.  <br /></td></tr>
+<tr class="memitem:ga2d9646f01546e3e847b61d63e0a7777d" id="r_ga2d9646f01546e3e847b61d63e0a7777d"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga2d9646f01546e3e847b61d63e0a7777d">PIN_RFID_RST</a> = 49</td></tr>
+<tr class="memdesc:ga2d9646f01546e3e847b61d63e0a7777d"><td class="mdescLeft">&#160;</td><td class="mdescRight">RST del lector RC522.  <br /></td></tr>
+<tr class="memitem:ga026e85f2fc65b01fecf118f36b493f5b" id="r_ga026e85f2fc65b01fecf118f36b493f5b"><td class="memItemLeft">const bool&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga026e85f2fc65b01fecf118f36b493f5b">CALIBRAR_HALL</a> = true</td></tr>
+<tr class="memdesc:ga026e85f2fc65b01fecf118f36b493f5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">true: al encender, el nivel que tenga el sensor Hall se toma como "puerta
+cerrada".  <br /></td></tr>
+<tr class="memitem:gac46678b7a3ea4ee84eee91d6157cd4fe" id="r_gac46678b7a3ea4ee84eee91d6157cd4fe"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#gac46678b7a3ea4ee84eee91d6157cd4fe">hallPuertaCerrada</a> = HIGH</td></tr>
+<tr class="memdesc:gac46678b7a3ea4ee84eee91d6157cd4fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel del Hall con la puerta cerrada (se mide en <a class="el" href="group__principal.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Inicialización del sistema.">setup()</a>).  <br /></td></tr>
+<tr class="memitem:ga3094a5b3c922db30559ccbcbb5668870" id="r_ga3094a5b3c922db30559ccbcbb5668870"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga3094a5b3c922db30559ccbcbb5668870">TIEMPO_ANTIREBOTE</a> = 50</td></tr>
+<tr class="memdesc:ga3094a5b3c922db30559ccbcbb5668870"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms que debe durar un cambio del Hall para contarlo  <br /></td></tr>
+<tr class="memitem:ga1c6da1b5a5008631c5c26ac323b59e19" id="r_ga1c6da1b5a5008631c5c26ac323b59e19"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga1c6da1b5a5008631c5c26ac323b59e19">RELE_ENCENDIDO</a> = HIGH</td></tr>
+<tr class="memdesc:ga1c6da1b5a5008631c5c26ac323b59e19"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que enciende el relé.  <br /></td></tr>
+<tr class="memitem:ga2a84f911cce707970265886564f86348" id="r_ga2a84f911cce707970265886564f86348"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga2a84f911cce707970265886564f86348">RELE_APAGADO</a> = (<a class="el" href="group__config.html#ga1c6da1b5a5008631c5c26ac323b59e19">RELE_ENCENDIDO</a> == HIGH) ? LOW : HIGH</td></tr>
+<tr class="memdesc:ga2a84f911cce707970265886564f86348"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nivel que apaga el relé  <br /></td></tr>
+<tr class="memitem:ga1a6756c68263a2f25d2992f6a66cf9fa" id="r_ga1a6756c68263a2f25d2992f6a66cf9fa"><td class="memItemLeft">const bool&#160;</td><td class="memItemRight"><a class="el" href="group__config.html#ga1a6756c68263a2f25d2992f6a66cf9fa">USAR_SENSOR_PUERTA</a> = true</td></tr>
+<tr class="memdesc:ga1a6756c68263a2f25d2992f6a66cf9fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">false si NO hay sensor Hall conectado (o para pruebas): la puerta se considera siempre cerrada y sí se climatiza.  <br /></td></tr>
+<tr class="memitem:ga78e079c658bb74084cba1f05475e9c0a" id="r_ga78e079c658bb74084cba1f05475e9c0a"><td class="memItemLeft">Servo&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga78e079c658bb74084cba1f05475e9c0a">servomotor</a></td></tr>
+<tr class="memdesc:ga78e079c658bb74084cba1f05475e9c0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Servo de la rejilla del clima.  <br /></td></tr>
+<tr class="memitem:gacc479275c64c51842f6b72438287862a" id="r_gacc479275c64c51842f6b72438287862a"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gacc479275c64c51842f6b72438287862a">textoLinea1</a> [17] = &quot;&quot;</td></tr>
+<tr class="memdesc:gacc479275c64c51842f6b72438287862a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto de la fila 1 del LCD (16 caracteres).  <br /></td></tr>
+<tr class="memitem:ga6edf20034b2a9ccf28e12e574cf08e33" id="r_ga6edf20034b2a9ccf28e12e574cf08e33"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga6edf20034b2a9ccf28e12e574cf08e33">textoLinea2</a> [17] = &quot;&quot;</td></tr>
+<tr class="memdesc:ga6edf20034b2a9ccf28e12e574cf08e33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto de la fila 2 del LCD (16 caracteres).  <br /></td></tr>
+<tr class="memitem:gaf23122c8ec80e5433ec52a1a453db68a" id="r_gaf23122c8ec80e5433ec52a1a453db68a"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a> = 4</td></tr>
+<tr class="memdesc:gaf23122c8ec80e5433ec52a1a453db68a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filas del teclado.  <br /></td></tr>
+<tr class="memitem:gafb4ab63566c1b5c644132c61547e83cf" id="r_gafb4ab63566c1b5c644132c61547e83cf"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a> = 4</td></tr>
+<tr class="memdesc:gafb4ab63566c1b5c644132c61547e83cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Columnas del teclado.  <br /></td></tr>
+<tr class="memitem:ga87bdb1f50da6d2ab1cab6c51031435d0" id="r_ga87bdb1f50da6d2ab1cab6c51031435d0"><td class="memItemLeft">char&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga87bdb1f50da6d2ab1cab6c51031435d0">teclas</a> [<a class="el" href="group__objetos.html#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>][<a class="el" href="group__objetos.html#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>]</td></tr>
+<tr class="memdesc:ga87bdb1f50da6d2ab1cab6c51031435d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Distribución de las teclas del teclado 4x4.  <br /></td></tr>
+<tr class="memitem:gad243ec4d9e9fedf0e5b1157d35620176" id="r_gad243ec4d9e9fedf0e5b1157d35620176"><td class="memItemLeft">byte&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gad243ec4d9e9fedf0e5b1157d35620176">pinesFilas</a> [<a class="el" href="group__objetos.html#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>] = {30, 32, 34, 36}</td></tr>
+<tr class="memdesc:gad243ec4d9e9fedf0e5b1157d35620176"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las filas.  <br /></td></tr>
+<tr class="memitem:ga1e16f0f703870845559d2d6207c0d00b" id="r_ga1e16f0f703870845559d2d6207c0d00b"><td class="memItemLeft">byte&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#ga1e16f0f703870845559d2d6207c0d00b">pinesColumnas</a> [<a class="el" href="group__objetos.html#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>] = {38, 40, 42, 44}</td></tr>
+<tr class="memdesc:ga1e16f0f703870845559d2d6207c0d00b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las columnas.  <br /></td></tr>
+<tr class="memitem:gaea7a1b4fab75ae5bad9fbbc61bdb5289" id="r_gaea7a1b4fab75ae5bad9fbbc61bdb5289"><td class="memItemLeft">Keypad&#160;</td><td class="memItemRight"><a class="el" href="group__objetos.html#gaea7a1b4fab75ae5bad9fbbc61bdb5289">teclado</a> = Keypad(makeKeymap(<a class="el" href="group__objetos.html#ga87bdb1f50da6d2ab1cab6c51031435d0">teclas</a>), <a class="el" href="group__objetos.html#gad243ec4d9e9fedf0e5b1157d35620176">pinesFilas</a>, <a class="el" href="group__objetos.html#ga1e16f0f703870845559d2d6207c0d00b">pinesColumnas</a>, <a class="el" href="group__objetos.html#gaf23122c8ec80e5433ec52a1a453db68a">FILAS</a>, <a class="el" href="group__objetos.html#gafb4ab63566c1b5c644132c61547e83cf">COLUMNAS</a>)</td></tr>
+<tr class="memdesc:gaea7a1b4fab75ae5bad9fbbc61bdb5289"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado 4x4.  <br /></td></tr>
+<tr class="memitem:ga5d37e64c20bbf1d369fe3b3cef7cd5a4" id="r_ga5d37e64c20bbf1d369fe3b3cef7cd5a4"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga5d37e64c20bbf1d369fe3b3cef7cd5a4">MAX_USUARIOS</a> = 10</td></tr>
+<tr class="memdesc:ga5d37e64c20bbf1d369fe3b3cef7cd5a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuántos usuarios caben en total.  <br /></td></tr>
+<tr class="memitem:gabc70500a80e8235c67f883cbab0790b2" id="r_gabc70500a80e8235c67f883cbab0790b2"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gabc70500a80e8235c67f883cbab0790b2">EEPROM_MARCA</a> = 0x5E</td></tr>
+<tr class="memdesc:gabc70500a80e8235c67f883cbab0790b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Si el byte 0 tiene este valor, la EEPROM ya fue inicializada.  <br /></td></tr>
+<tr class="memitem:gad9a39912cb09a111483ff2859efa7a2a" id="r_gad9a39912cb09a111483ff2859efa7a2a"><td class="memItemLeft">const byte&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gad9a39912cb09a111483ff2859efa7a2a">EEPROM_MARCA_ANTERIOR</a> = 0x5D</td></tr>
+<tr class="memdesc:gad9a39912cb09a111483ff2859efa7a2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marca de la versión 1: se conservan las tarjetas y se corrigen los límites.  <br /></td></tr>
+<tr class="memitem:gaf9d8bc8d50d3d21d23b5b9a3849c0a42" id="r_gaf9d8bc8d50d3d21d23b5b9a3849c0a42"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gaf9d8bc8d50d3d21d23b5b9a3849c0a42">LIMITE_PMV_BAJO</a> = -0.3</td></tr>
+<tr class="memdesc:gaf9d8bc8d50d3d21d23b5b9a3849c0a42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Por debajo: servo a -90° (frío).  <br /></td></tr>
+<tr class="memitem:ga8e6c1449be9223a259e23ed62df518a8" id="r_ga8e6c1449be9223a259e23ed62df518a8"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga8e6c1449be9223a259e23ed62df518a8">LIMITE_PMV_ALTO</a> = 0.3</td></tr>
+<tr class="memdesc:ga8e6c1449be9223a259e23ed62df518a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Por encima: ventilador y servo a +90°. Entre las categorías A (±0.2) y B (±0.5) de la ISO 7730.  <br /></td></tr>
+<tr class="memitem:gaf295b973a72072a1a2c84c2311bbf114" id="r_gaf295b973a72072a1a2c84c2311bbf114"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gaf295b973a72072a1a2c84c2311bbf114">TIEMPO_MINIMO_ACTUADOR</a> = 4000</td></tr>
+<tr class="memdesc:gaf295b973a72072a1a2c84c2311bbf114"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tiempo mínimo en VENTILADOR_ACTIVO o SERVO_ACTIVO (ms).  <br /></td></tr>
+<tr class="memitem:ga9cc218666e64e47b6781c4509550e87b" id="r_ga9cc218666e64e47b6781c4509550e87b"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga9cc218666e64e47b6781c4509550e87b">INDICE_ADMIN</a> = 0</td></tr>
+<tr class="memdesc:ga9cc218666e64e47b6781c4509550e87b"><td class="mdescLeft">&#160;</td><td class="mdescRight">El usuario número 0 es el administrador.  <br /></td></tr>
+<tr class="memitem:ga0bac5e687051fe50537e3d72776e3cb6" id="r_ga0bac5e687051fe50537e3d72776e3cb6"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga0bac5e687051fe50537e3d72776e3cb6">CANTIDAD_INICIAL</a> = 1</td></tr>
+<tr class="memdesc:ga0bac5e687051fe50537e3d72776e3cb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Usuarios de fábrica.  <br /></td></tr>
+<tr class="memitem:ga63d142e4b5f98f3271cd3c3ed70c40e2" id="r_ga63d142e4b5f98f3271cd3c3ed70c40e2"><td class="memItemLeft">const <a class="el" href="struct_usuario.html">Usuario</a>&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga63d142e4b5f98f3271cd3c3ed70c40e2">USUARIOS_INICIALES</a> [<a class="el" href="group__usuarios.html#ga0bac5e687051fe50537e3d72776e3cb6">CANTIDAD_INICIAL</a>]</td></tr>
+<tr class="memdesc:ga63d142e4b5f98f3271cd3c3ed70c40e2"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_usuario.html" title="Datos de un usuario, tal como se guardan en la EEPROM.">Usuario</a> de fábrica: solo el administrador.  <br /></td></tr>
+<tr class="memitem:ga1d063905adcef00b45f3155285d0cba6" id="r_ga1d063905adcef00b45f3155285d0cba6"><td class="memItemLeft"><a class="el" href="struct_usuario.html">Usuario</a>&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga1d063905adcef00b45f3155285d0cba6">usuarios</a> [<a class="el" href="group__usuarios.html#ga5d37e64c20bbf1d369fe3b3cef7cd5a4">MAX_USUARIOS</a>]</td></tr>
+<tr class="memdesc:ga1d063905adcef00b45f3155285d0cba6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia de trabajo de los usuarios en la RAM.  <br /></td></tr>
+<tr class="memitem:gafb1a3aecfc87c33afd4f733f0e229fe4" id="r_gafb1a3aecfc87c33afd4f733f0e229fe4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gafb1a3aecfc87c33afd4f733f0e229fe4">cantidadUsuarios</a> = 0</td></tr>
+<tr class="memdesc:gafb1a3aecfc87c33afd4f733f0e229fe4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Usuarios registrados.  <br /></td></tr>
+<tr class="memitem:ga1038ffdc8ffa327d1987c98a9314cf56" id="r_ga1038ffdc8ffa327d1987c98a9314cf56"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga1038ffdc8ffa327d1987c98a9314cf56">usuarioActual</a> = -1</td></tr>
+<tr class="memdesc:ga1038ffdc8ffa327d1987c98a9314cf56"><td class="mdescLeft">&#160;</td><td class="mdescRight">Posición del usuario en <a class="el" href="group__usuarios.html#ga1d063905adcef00b45f3155285d0cba6" title="Copia de trabajo de los usuarios en la RAM.">usuarios</a> (-1 = ninguno).  <br /></td></tr>
+<tr class="memitem:ga893d336764484abdfc330ba3a7fd20b6" id="r_ga893d336764484abdfc330ba3a7fd20b6"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga893d336764484abdfc330ba3a7fd20b6">claveEscrita</a> = &quot;&quot;</td></tr>
+<tr class="memdesc:ga893d336764484abdfc330ba3a7fd20b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dígitos que la persona lleva escritos.  <br /></td></tr>
+<tr class="memitem:ga35c6d852422d51628a060ad8f323746e" id="r_ga35c6d852422d51628a060ad8f323746e"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga35c6d852422d51628a060ad8f323746e">intentosFallidos</a> = 0</td></tr>
+<tr class="memdesc:ga35c6d852422d51628a060ad8f323746e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Claves incorrectas seguidas.  <br /></td></tr>
+<tr class="memitem:gaba9a1d38ad77042662199191565d0b4c" id="r_gaba9a1d38ad77042662199191565d0b4c"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gaba9a1d38ad77042662199191565d0b4c">motivoAlarma</a> = &quot;TEMP ALTA&quot;</td></tr>
+<tr class="memdesc:gaba9a1d38ad77042662199191565d0b4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Motivo que muestra la pantalla de ALARMA ("INTRUSION" o "TEMP ALTA").  <br /></td></tr>
+<tr class="memitem:gaac5204232a672db2618f9f62c00b2aca" id="r_gaac5204232a672db2618f9f62c00b2aca"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gaac5204232a672db2618f9f62c00b2aca">TIEMPO_ALARMA_INTRUSION</a> = 3000</td></tr>
+<tr class="memdesc:gaac5204232a672db2618f9f62c00b2aca"><td class="mdescLeft">&#160;</td><td class="mdescRight">La alarma de intrusión se quita sola a los 3 s.  <br /></td></tr>
+<tr class="memitem:ga5df393c44c37eed949a3e80b8ac70873" id="r_ga5df393c44c37eed949a3e80b8ac70873"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga5df393c44c37eed949a3e80b8ac70873">ultimoSegundoAlarma</a> = -1</td></tr>
+<tr class="memdesc:ga5df393c44c37eed949a3e80b8ac70873"><td class="mdescLeft">&#160;</td><td class="mdescRight">Último valor dibujado de la cuenta regresiva de la alarma.  <br /></td></tr>
+<tr class="memitem:ga3f4f3977ba3e426a2a3a6cfdf3d376e2" id="r_ga3f4f3977ba3e426a2a3a6cfdf3d376e2"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga3f4f3977ba3e426a2a3a6cfdf3d376e2">momentoInicioBloqueo</a> = 0</td></tr>
+<tr class="memdesc:ga3f4f3977ba3e426a2a3a6cfdf3d376e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuándo empezó el bloqueo (sigue aunque haya alarma).  <br /></td></tr>
+<tr class="memitem:ga7770e4f2294a915ce180b7ad8513a249" id="r_ga7770e4f2294a915ce180b7ad8513a249"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga7770e4f2294a915ce180b7ad8513a249">alarmaDuranteBloqueo</a> = false</td></tr>
+<tr class="memdesc:ga7770e4f2294a915ce180b7ad8513a249"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si la alarma interrumpió un bloqueo  <br /></td></tr>
+<tr class="memitem:gac069e86204ddf89ab151c46e5664016a" id="r_gac069e86204ddf89ab151c46e5664016a"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gac069e86204ddf89ab151c46e5664016a">momentoUltimoSegundo</a> = 0</td></tr>
+<tr class="memdesc:gac069e86204ddf89ab151c46e5664016a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Última vez que se dibujó la cuenta regresiva del bloqueo.  <br /></td></tr>
+<tr class="memitem:ga122bce76db5e3cf7c8bbadb50779bc75" id="r_ga122bce76db5e3cf7c8bbadb50779bc75"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga122bce76db5e3cf7c8bbadb50779bc75">uidNuevo</a> = &quot;&quot;</td></tr>
+<tr class="memdesc:ga122bce76db5e3cf7c8bbadb50779bc75"><td class="mdescLeft">&#160;</td><td class="mdescRight">UID de la tarjeta que se está registrando.  <br /></td></tr>
+<tr class="memitem:gad8a846b7b438d607548d503ef463201d" id="r_gad8a846b7b438d607548d503ef463201d"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#gad8a846b7b438d607548d503ef463201d">numeroEscrito</a> = &quot;&quot;</td></tr>
+<tr class="memdesc:gad8a846b7b438d607548d503ef463201d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Número de usuario que escribe el administrador.  <br /></td></tr>
+<tr class="memitem:ga8ecb7e9f6a6452ab72a7bf7ba356c27c" id="r_ga8ecb7e9f6a6452ab72a7bf7ba356c27c"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__usuarios.html#ga8ecb7e9f6a6452ab72a7bf7ba356c27c">usuarioElegido</a> = -1</td></tr>
+<tr class="memdesc:ga8ecb7e9f6a6452ab72a7bf7ba356c27c"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_usuario.html" title="Datos de un usuario, tal como se guardan en la EEPROM.">Usuario</a> elegido para borrar o modificar (-1 = aún no).  <br /></td></tr>
+<tr class="memitem:ga756d78d620710a80941ec9657ccaec3e" id="r_ga756d78d620710a80941ec9657ccaec3e"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga756d78d620710a80941ec9657ccaec3e">LUZ_OSCURO</a> = 250</td></tr>
+<tr class="memdesc:ga756d78d620710a80941ec9657ccaec3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Luz menor: salón a oscuras, modo ahorro (medido en el laboratorio).  <br /></td></tr>
+<tr class="memitem:gacbe44242303dab9bc1ee129cee5e9384" id="r_gacbe44242303dab9bc1ee129cee5e9384"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#gacbe44242303dab9bc1ee129cee5e9384">LUZ_SOL</a> = 800</td></tr>
+<tr class="memdesc:gacbe44242303dab9bc1ee129cee5e9384"><td class="mdescLeft">&#160;</td><td class="mdescRight">Luz mayor: sol fuerte.  <br /></td></tr>
+<tr class="memitem:ga4b4b73e385b684f22f76257a580900bf" id="r_ga4b4b73e385b684f22f76257a580900bf"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga4b4b73e385b684f22f76257a580900bf">AJUSTE_SOL</a> = 0.2</td></tr>
+<tr class="memdesc:ga4b4b73e385b684f22f76257a580900bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lo que se suma al PMV con sol fuerte.  <br /></td></tr>
+<tr class="memitem:ga8347aeb522c9e13e9f376640fad780e7" id="r_ga8347aeb522c9e13e9f376640fad780e7"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga8347aeb522c9e13e9f376640fad780e7">temperatura</a> = 0</td></tr>
+<tr class="memdesc:ga8347aeb522c9e13e9f376640fad780e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Temperatura del aire, °C (DHT11).  <br /></td></tr>
+<tr class="memitem:gab87b61efa0b549971345fee8c768ebdd" id="r_gab87b61efa0b549971345fee8c768ebdd"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#gab87b61efa0b549971345fee8c768ebdd">temperaturaRadiante</a> = 0</td></tr>
+<tr class="memdesc:gab87b61efa0b549971345fee8c768ebdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Temperatura radiante, °C (LM35).  <br /></td></tr>
+<tr class="memitem:ga34280c09711b9f4f72211e5c467b57bf" id="r_ga34280c09711b9f4f72211e5c467b57bf"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga34280c09711b9f4f72211e5c467b57bf">humedad</a> = 0</td></tr>
+<tr class="memdesc:ga34280c09711b9f4f72211e5c467b57bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Humedad relativa, %.  <br /></td></tr>
+<tr class="memitem:ga361d9560a5d2b91fded39e22d14764e4" id="r_ga361d9560a5d2b91fded39e22d14764e4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga361d9560a5d2b91fded39e22d14764e4">luz</a> = 0</td></tr>
+<tr class="memdesc:ga361d9560a5d2b91fded39e22d14764e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lectura del LDR (0 a 1023).  <br /></td></tr>
+<tr class="memitem:gaff381a7259773b6beefe13660426e997" id="r_gaff381a7259773b6beefe13660426e997"><td class="memItemLeft">float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#gaff381a7259773b6beefe13660426e997">pmv</a> = 0</td></tr>
+<tr class="memdesc:gaff381a7259773b6beefe13660426e997"><td class="mdescLeft">&#160;</td><td class="mdescRight">Último PMV calculado.  <br /></td></tr>
+<tr class="memitem:ga0cd12ea295bf23c2070f2ac4b396d27b" id="r_ga0cd12ea295bf23c2070f2ac4b396d27b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga0cd12ea295bf23c2070f2ac4b396d27b">lecturasCalientes</a> = 0</td></tr>
+<tr class="memdesc:ga0cd12ea295bf23c2070f2ac4b396d27b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lecturas seguidas por encima de 30 °C.  <br /></td></tr>
+<tr class="memitem:ga267d3542a53709cb8e5743d9fa34ca5a" id="r_ga267d3542a53709cb8e5743d9fa34ca5a"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga267d3542a53709cb8e5743d9fa34ca5a">hayLecturaNueva</a> = false</td></tr>
+<tr class="memdesc:ga267d3542a53709cb8e5743d9fa34ca5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">true cuando el estado actual aún no revisó la última lectura  <br /></td></tr>
+<tr class="memitem:ga376d2bf43483fd2b617976bc3cdbedc1" id="r_ga376d2bf43483fd2b617976bc3cdbedc1"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#ga376d2bf43483fd2b617976bc3cdbedc1">ACTIVIDAD_MET</a> = 1.0</td></tr>
+<tr class="memdesc:ga376d2bf43483fd2b617976bc3cdbedc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Actividad metabólica (met): sentado, trabajo ligero.  <br /></td></tr>
+<tr class="memitem:gadfe12a1dc479b9e5cdf1e93c742cc483" id="r_gadfe12a1dc479b9e5cdf1e93c742cc483"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#gadfe12a1dc479b9e5cdf1e93c742cc483">ROPA_CLO</a> = 0.8</td></tr>
+<tr class="memdesc:gadfe12a1dc479b9e5cdf1e93c742cc483"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aislamiento de la ropa (clo): ropa de oficina.  <br /></td></tr>
+<tr class="memitem:gabf98983aacdc7bb0ca96929fd7a828c5" id="r_gabf98983aacdc7bb0ca96929fd7a828c5"><td class="memItemLeft">const float&#160;</td><td class="memItemRight"><a class="el" href="group__sensores.html#gabf98983aacdc7bb0ca96929fd7a828c5">VELOCIDAD_AIRE</a> = 0.3</td></tr>
+<tr class="memdesc:gabf98983aacdc7bb0ca96929fd7a828c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Velocidad del aire (m/s).  <br /></td></tr>
+<tr class="memitem:ga1152c324c35402f12adc06b09a2769cc" id="r_ga1152c324c35402f12adc06b09a2769cc"><td class="memItemLeft"><a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a>&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga1152c324c35402f12adc06b09a2769cc">estado</a> = <a class="el" href="group__estados.html#gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2">ESPERANDO_TARJETA</a></td></tr>
+<tr class="memdesc:ga1152c324c35402f12adc06b09a2769cc"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> actual.  <br /></td></tr>
+<tr class="memitem:gaa6c08117023a57c98687b1b19151cf84" id="r_gaa6c08117023a57c98687b1b19151cf84"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gaa6c08117023a57c98687b1b19151cf84">NUM_ESTADOS</a> = 11</td></tr>
+<tr class="memdesc:gaa6c08117023a57c98687b1b19151cf84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cantidad de estados de <a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a>.  <br /></td></tr>
+<tr class="memitem:gad3d5e895c0adb225aa5c8b23f1c1ce9c" id="r_gad3d5e895c0adb225aa5c8b23f1c1ce9c"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gad3d5e895c0adb225aa5c8b23f1c1ce9c">NUM_TRANSICIONES</a> = 27</td></tr>
+<tr class="memdesc:gad3d5e895c0adb225aa5c8b23f1c1ce9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transiciones registradas en <a class="el" href="group__estados.html#ga6e0dfc18e75e563feef212c2bcbbe135" title="Registra en maquina las transiciones y las acciones de entrada y salida.">configurarMaquina()</a>.  <br /></td></tr>
+<tr class="memitem:ga5305af9c7c19744e30022e3cb37e74b8" id="r_ga5305af9c7c19744e30022e3cb37e74b8"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga5305af9c7c19744e30022e3cb37e74b8">SIN_PEDIDO</a> = -1</td></tr>
+<tr class="memdesc:ga5305af9c7c19744e30022e3cb37e74b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de <a class="el" href="group__estados.html#gad9b9a4ff92b73e0fcc9b83c15c64ffea" title="Estado al que cambiarEstado() pide ir; lo leen las condiciones de las transiciones.">estadoPedido</a> cuando no se pide ningún cambio.  <br /></td></tr>
+<tr class="memitem:gad9b9a4ff92b73e0fcc9b83c15c64ffea" id="r_gad9b9a4ff92b73e0fcc9b83c15c64ffea"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gad9b9a4ff92b73e0fcc9b83c15c64ffea">estadoPedido</a> = <a class="el" href="group__estados.html#ga5305af9c7c19744e30022e3cb37e74b8">SIN_PEDIDO</a></td></tr>
+<tr class="memdesc:gad9b9a4ff92b73e0fcc9b83c15c64ffea"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> al que <a class="el" href="group__estados.html#ga936a3d57997e1fe65903ba9917462c94" title="Cambia de estado a través de la máquina de estados.">cambiarEstado()</a> pide ir; lo leen las condiciones de las transiciones.  <br /></td></tr>
+<tr class="memitem:ga279f83a40c9eda1c6052441cab3ad104" id="r_ga279f83a40c9eda1c6052441cab3ad104"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga279f83a40c9eda1c6052441cab3ad104">TIEMPO_ENTRE_LECTURAS</a> = 1000</td></tr>
+<tr class="memdesc:ga279f83a40c9eda1c6052441cab3ad104"><td class="mdescLeft">&#160;</td><td class="mdescRight">PMV cada 1 s (DHT11 cada 2 s).  <br /></td></tr>
+<tr class="memitem:gac8af80815307a051bce19e5dfcc8224c" id="r_gac8af80815307a051bce19e5dfcc8224c"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#gac8af80815307a051bce19e5dfcc8224c">TIEMPO_BLOQUEO</a> = 30000</td></tr>
+<tr class="memdesc:gac8af80815307a051bce19e5dfcc8224c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Duración del bloqueo (ms).  <br /></td></tr>
+<tr class="memitem:ga4145b6944ae91ba755b8302a38d0f585" id="r_ga4145b6944ae91ba755b8302a38d0f585"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__estados.html#ga4145b6944ae91ba755b8302a38d0f585">momentoEntradaEstado</a> = 0</td></tr>
+<tr class="memdesc:ga4145b6944ae91ba755b8302a38d0f585"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuándo se entró al estado actual.  <br /></td></tr>
+<tr class="memitem:gaf4b6e07ca547990dfc7e1ba4dcff699a" id="r_gaf4b6e07ca547990dfc7e1ba4dcff699a"><td class="memItemLeft">volatile unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#gaf4b6e07ca547990dfc7e1ba4dcff699a">ticksMs</a> = 0</td></tr>
+<tr class="memdesc:gaf4b6e07ca547990dfc7e1ba4dcff699a"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms desde el arranque, contados por la ISR  <br /></td></tr>
+<tr class="memitem:ga73a914bff8e1ac2c65b225bb3fe38f94" id="r_ga73a914bff8e1ac2c65b225bb3fe38f94"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga73a914bff8e1ac2c65b225bb3fe38f94">puertaAbiertaFiltrada</a> = false</td></tr>
+<tr class="memdesc:ga73a914bff8e1ac2c65b225bb3fe38f94"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="group__estados.html#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> de la puerta ya filtrado (lo actualiza la ISR).  <br /></td></tr>
+<tr class="memitem:ga70aaf239edcb1d592f22b95d81d84c0d" id="r_ga70aaf239edcb1d592f22b95d81d84c0d"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga70aaf239edcb1d592f22b95d81d84c0d">puertaSeAbrio</a> = false</td></tr>
+<tr class="memdesc:ga70aaf239edcb1d592f22b95d81d84c0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">La ISR lo pone en true cuando la puerta se abre.  <br /></td></tr>
+<tr class="memitem:ga021f408002daeca2733df41b7292c4bb" id="r_ga021f408002daeca2733df41b7292c4bb"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga021f408002daeca2733df41b7292c4bb">cambioPuertaPendiente</a> = false</td></tr>
+<tr class="memdesc:ga021f408002daeca2733df41b7292c4bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">La ISR avisa a <a class="el" href="group__principal.html#gafe461d27b9c48d5921c00d521181f12f" title="Ciclo principal, sin delay().">loop()</a> que informe el cambio por serie.  <br /></td></tr>
+<tr class="memitem:ga3da628fb519c34f716a29d298f947461" id="r_ga3da628fb519c34f716a29d298f947461"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga3da628fb519c34f716a29d298f947461">puertaCandidata</a> = false</td></tr>
+<tr class="memdesc:ga3da628fb519c34f716a29d298f947461"><td class="mdescLeft">&#160;</td><td class="mdescRight">Última lectura del Hall, aún sin confirmar.  <br /></td></tr>
+<tr class="memitem:ga232515800251f69a8cee1f8b8ab66f1e" id="r_ga232515800251f69a8cee1f8b8ab66f1e"><td class="memItemLeft">volatile unsigned int&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga232515800251f69a8cee1f8b8ab66f1e">msPuertaEstable</a> = 0</td></tr>
+<tr class="memdesc:ga232515800251f69a8cee1f8b8ab66f1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms que lleva estable la lectura del Hall  <br /></td></tr>
+<tr class="memitem:ga417eb0611e4e3879b6e52aa9d3b13faa" id="r_ga417eb0611e4e3879b6e52aa9d3b13faa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga417eb0611e4e3879b6e52aa9d3b13faa">mensajeActivo</a> = false</td></tr>
+<tr class="memdesc:ga417eb0611e4e3879b6e52aa9d3b13faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">true mientras hay un mensaje temporal en el LCD  <br /></td></tr>
+<tr class="memitem:gaf23bf62893572bcffdfd635ddc902515" id="r_gaf23bf62893572bcffdfd635ddc902515"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#gaf23bf62893572bcffdfd635ddc902515">parpadeoActivo</a> = false</td></tr>
+<tr class="memdesc:gaf23bf62893572bcffdfd635ddc902515"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si hay un LED parpadeando  <br /></td></tr>
+<tr class="memitem:ga6df6d7c9c785ad7acdf996de216479d6" id="r_ga6df6d7c9c785ad7acdf996de216479d6"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga6df6d7c9c785ad7acdf996de216479d6">ledQueParpadea</a> = <a class="el" href="group__config.html#gad29a6f5074a504a10f29a6d86597dfe3">LED_ROJO</a></td></tr>
+<tr class="memdesc:ga6df6d7c9c785ad7acdf996de216479d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED que parpadea.  <br /></td></tr>
+<tr class="memitem:ga2ae3261ade074646929b30d72f35faff" id="r_ga2ae3261ade074646929b30d72f35faff"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga2ae3261ade074646929b30d72f35faff">SERVO_NEUTRO</a> = 90</td></tr>
+<tr class="memdesc:ga2ae3261ade074646929b30d72f35faff"><td class="mdescLeft">&#160;</td><td class="mdescRight">0°: PMV dentro del rango  <br /></td></tr>
+<tr class="memitem:ga9010c3159e24ee7be0cdbd66e6a75f1a" id="r_ga9010c3159e24ee7be0cdbd66e6a75f1a"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga9010c3159e24ee7be0cdbd66e6a75f1a">SERVO_CALOR</a> = 180</td></tr>
+<tr class="memdesc:ga9010c3159e24ee7be0cdbd66e6a75f1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">+90°: PMV alto  <br /></td></tr>
+<tr class="memitem:ga6ec56b269cf382f0e13d10894f804371" id="r_ga6ec56b269cf382f0e13d10894f804371"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga6ec56b269cf382f0e13d10894f804371">SERVO_FRIO</a> = 0</td></tr>
+<tr class="memdesc:ga6ec56b269cf382f0e13d10894f804371"><td class="mdescLeft">&#160;</td><td class="mdescRight">-90°: PMV bajo  <br /></td></tr>
+<tr class="memitem:ga142f3883b96135c113e08d0cd209904c" id="r_ga142f3883b96135c113e08d0cd209904c"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga142f3883b96135c113e08d0cd209904c">TIEMPO_SOLTAR_SERVO</a> = 700</td></tr>
+<tr class="memdesc:ga142f3883b96135c113e08d0cd209904c"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms que se espera antes de soltar el servo (detach)  <br /></td></tr>
+<tr class="memitem:ga825ccd35dfe8cf0bf3ca2292ef696629" id="r_ga825ccd35dfe8cf0bf3ca2292ef696629"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#ga825ccd35dfe8cf0bf3ca2292ef696629">posicionServo</a> = <a class="el" href="group__actuadores.html#ga2ae3261ade074646929b30d72f35faff">SERVO_NEUTRO</a></td></tr>
+<tr class="memdesc:ga825ccd35dfe8cf0bf3ca2292ef696629"><td class="mdescLeft">&#160;</td><td class="mdescRight">Última posición enviada al servo.  <br /></td></tr>
+<tr class="memitem:gabc42a6bf3040d98239ba29b7fc37f2af" id="r_gabc42a6bf3040d98239ba29b7fc37f2af"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__actuadores.html#gabc42a6bf3040d98239ba29b7fc37f2af">servoPorSoltar</a> = false</td></tr>
+<tr class="memdesc:gabc42a6bf3040d98239ba29b7fc37f2af"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si hay que soltar el servo pronto  <br /></td></tr>
+<tr class="memitem:ga8908a3e205883318bbd131a6cbbf91f1" id="r_ga8908a3e205883318bbd131a6cbbf91f1"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="group__tareas.html#ga8908a3e205883318bbd131a6cbbf91f1">pruebaReleActiva</a> = false</td></tr>
+<tr class="memdesc:ga8908a3e205883318bbd131a6cbbf91f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">true durante la prueba del relé al encender  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Control de acceso (RFID + clave) y confort térmico (PMV, ISO 7730) con Arduino Mega 2560. </p>
+<dl class="section version"><dt>Versión</dt><dd>9.0 </dd></dl>
+<dl class="section date"><dt>Fecha</dt><dd>2026 </dd></dl>
+<dl class="section author"><dt>Autor</dt><dd>Juan Sebastián Urrea Piedrahita, Andres Santiago Castillo Riascos, Daniel Alejandro Cometa - Arquitectura Computacional, Universidad del Cauca </dd></dl>
+
+<p class="definition">Definición en el archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+</div></div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="confort__termico_final_8ino.html">confort_termicoFinal.ino</a></li>
+    <li class="footer">Generado el <span class="timestamp"></span> para Control de acceso y confort termico por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,618 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Pantalla, LED, buzzer, relé y servo</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico<span id="projectnumber">&#160;8.0</span>
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__actuadores.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Pantalla, LED, buzzer, relé y servo </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Salidas del sistema.  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:ga0974c8e392ebe0b72d89dff7bf2db0d2" id="r_ga0974c8e392ebe0b72d89dff7bf2db0d2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga0974c8e392ebe0b72d89dff7bf2db0d2">mostrar</a> (String linea1, String linea2)</td></tr>
+<tr class="memdesc:ga0974c8e392ebe0b72d89dff7bf2db0d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escribe dos líneas en el LCD (borra la pantalla antes).  <br /></td></tr>
+<tr class="memitem:ga3bf241ac6b29419fd40be15c76ffc778" id="r_ga3bf241ac6b29419fd40be15c76ffc778"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga3bf241ac6b29419fd40be15c76ffc778">mostrarMensaje</a> (String linea1, String linea2, unsigned long milisegundos)</td></tr>
+<tr class="memdesc:ga3bf241ac6b29419fd40be15c76ffc778"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra un mensaje temporal.  <br /></td></tr>
+<tr class="memitem:gaf751ab5ae966a4bb693b7bfc9a345d95" id="r_gaf751ab5ae966a4bb693b7bfc9a345d95"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaf751ab5ae966a4bb693b7bfc9a345d95">apagarTodo</a> ()</td></tr>
+<tr class="memdesc:gaf751ab5ae966a4bb693b7bfc9a345d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apaga los LED, el buzzer, el ventilador y el parpadeo.  <br /></td></tr>
+<tr class="memitem:ga267d74c2cf3e5154e48f0ed6118221ad" id="r_ga267d74c2cf3e5154e48f0ed6118221ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga267d74c2cf3e5154e48f0ed6118221ad">empezarParpadeo</a> (int led, unsigned long intervalo)</td></tr>
+<tr class="memdesc:ga267d74c2cf3e5154e48f0ed6118221ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empieza a parpadear un LED: programa la tarea <a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823" title="Cambiar el LED que parpadea (cada 250 a 500 ms, periódica).">asyncParpadeo</a>.  <br /></td></tr>
+<tr class="memitem:ga94d6a029db9a8b9f8accd135a138a109" id="r_ga94d6a029db9a8b9f8accd135a138a109"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga94d6a029db9a8b9f8accd135a138a109">ventilador</a> (bool encendido)</td></tr>
+<tr class="memdesc:ga94d6a029db9a8b9f8accd135a138a109"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enciende o apaga el ventilador por el relé.  <br /></td></tr>
+<tr class="memitem:gaf2b2a035c7645cd221b12409b7a81001" id="r_gaf2b2a035c7645cd221b12409b7a81001"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaf2b2a035c7645cd221b12409b7a81001">moverServo</a> (int posicion)</td></tr>
+<tr class="memdesc:gaf2b2a035c7645cd221b12409b7a81001"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mueve el servo del clima a una posición y programa soltarlo.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ga417eb0611e4e3879b6e52aa9d3b13faa" id="r_ga417eb0611e4e3879b6e52aa9d3b13faa"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ga417eb0611e4e3879b6e52aa9d3b13faa">mensajeActivo</a> = false</td></tr>
+<tr class="memdesc:ga417eb0611e4e3879b6e52aa9d3b13faa"><td class="mdescLeft">&#160;</td><td class="mdescRight">true mientras hay un mensaje temporal en el LCD  <br /></td></tr>
+<tr class="memitem:gaf23bf62893572bcffdfd635ddc902515" id="r_gaf23bf62893572bcffdfd635ddc902515"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#gaf23bf62893572bcffdfd635ddc902515">parpadeoActivo</a> = false</td></tr>
+<tr class="memdesc:gaf23bf62893572bcffdfd635ddc902515"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si hay un LED parpadeando  <br /></td></tr>
+<tr class="memitem:ga6df6d7c9c785ad7acdf996de216479d6" id="r_ga6df6d7c9c785ad7acdf996de216479d6"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga6df6d7c9c785ad7acdf996de216479d6">ledQueParpadea</a> = <a class="el" href="group__config.html#gad29a6f5074a504a10f29a6d86597dfe3">LED_ROJO</a></td></tr>
+<tr class="memdesc:ga6df6d7c9c785ad7acdf996de216479d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED que parpadea.  <br /></td></tr>
+<tr class="memitem:ga2ae3261ade074646929b30d72f35faff" id="r_ga2ae3261ade074646929b30d72f35faff"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga2ae3261ade074646929b30d72f35faff">SERVO_NEUTRO</a> = 90</td></tr>
+<tr class="memdesc:ga2ae3261ade074646929b30d72f35faff"><td class="mdescLeft">&#160;</td><td class="mdescRight">0°: PMV dentro del rango  <br /></td></tr>
+<tr class="memitem:ga9010c3159e24ee7be0cdbd66e6a75f1a" id="r_ga9010c3159e24ee7be0cdbd66e6a75f1a"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga9010c3159e24ee7be0cdbd66e6a75f1a">SERVO_CALOR</a> = 180</td></tr>
+<tr class="memdesc:ga9010c3159e24ee7be0cdbd66e6a75f1a"><td class="mdescLeft">&#160;</td><td class="mdescRight">+90°: PMV alto  <br /></td></tr>
+<tr class="memitem:ga6ec56b269cf382f0e13d10894f804371" id="r_ga6ec56b269cf382f0e13d10894f804371"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga6ec56b269cf382f0e13d10894f804371">SERVO_FRIO</a> = 0</td></tr>
+<tr class="memdesc:ga6ec56b269cf382f0e13d10894f804371"><td class="mdescLeft">&#160;</td><td class="mdescRight">-90°: PMV bajo  <br /></td></tr>
+<tr class="memitem:ga142f3883b96135c113e08d0cd209904c" id="r_ga142f3883b96135c113e08d0cd209904c"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#ga142f3883b96135c113e08d0cd209904c">TIEMPO_SOLTAR_SERVO</a> = 700</td></tr>
+<tr class="memdesc:ga142f3883b96135c113e08d0cd209904c"><td class="mdescLeft">&#160;</td><td class="mdescRight">ms que se espera antes de soltar el servo (detach)  <br /></td></tr>
+<tr class="memitem:ga825ccd35dfe8cf0bf3ca2292ef696629" id="r_ga825ccd35dfe8cf0bf3ca2292ef696629"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#ga825ccd35dfe8cf0bf3ca2292ef696629">posicionServo</a> = <a class="el" href="#ga2ae3261ade074646929b30d72f35faff">SERVO_NEUTRO</a></td></tr>
+<tr class="memdesc:ga825ccd35dfe8cf0bf3ca2292ef696629"><td class="mdescLeft">&#160;</td><td class="mdescRight">Última posición enviada al servo.  <br /></td></tr>
+<tr class="memitem:gabc42a6bf3040d98239ba29b7fc37f2af" id="r_gabc42a6bf3040d98239ba29b7fc37f2af"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#gabc42a6bf3040d98239ba29b7fc37f2af">servoPorSoltar</a> = false</td></tr>
+<tr class="memdesc:gabc42a6bf3040d98239ba29b7fc37f2af"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si hay que soltar el servo pronto  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Salidas del sistema. </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="ga0974c8e392ebe0b72d89dff7bf2db0d2" name="ga0974c8e392ebe0b72d89dff7bf2db0d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0974c8e392ebe0b72d89dff7bf2db0d2">&#9670;&#160;</a></span>mostrar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrar </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea2</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Escribe dos líneas en el LCD (borra la pantalla antes). </p>
+<p>Copia los textos en <a class="el" href="group__objetos.html#gacc479275c64c51842f6b72438287862a" title="Texto de la fila 1 del LCD (16 caracteres).">textoLinea1</a> y <a class="el" href="group__objetos.html#ga6edf20034b2a9ccf28e12e574cf08e33" title="Texto de la fila 2 del LCD (16 caracteres).">textoLinea2</a> (máximo 16 caracteres, lo que cabe en el LCD) y LiquidMenu redibuja la pantalla. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">linea1</td><td>Texto de la fila 1 </td></tr>
+    <tr><td class="paramname">linea2</td><td>Texto de la fila 2 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00591">591</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="group__objetos.html#gae901f7008adeb1f1bb91470f48ff2e64">menu()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00282">textoLinea1</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00283">textoLinea2</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01634">dibujarAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01238">procesarTeclaClave()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01403">procesarTeclaNumero()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 0 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 1 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga3bf241ac6b29419fd40be15c76ffc778" name="ga3bf241ac6b29419fd40be15c76ffc778"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3bf241ac6b29419fd40be15c76ffc778">&#9670;&#160;</a></span>mostrarMensaje()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void mostrarMensaje </td>
+          <td>(</td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">String</td>          <td class="paramname"><span class="paramname"><em>linea2</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>milisegundos</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Muestra un mensaje temporal. </p>
+<p>Mientras dura, <a class="el" href="group__principal.html#gafe461d27b9c48d5921c00d521181f12f" title="Ciclo principal, sin delay().">loop()</a> no atiende teclas ni tarjetas para que se alcance a leer. La tarea <a class="el" href="group__tareas.html#ga851578fbf296686ab4df5720315cc236" title="Quitar el mensaje temporal del LCD (una vez).">asyncMensaje</a> avisa cuando termina y <a class="el" href="group__tareas.html#ga3f5fb637b779a8fbd6c26abf352cad10" title="Tarea asyncMensaje: quita el mensaje temporal.">finMensaje()</a> lo quita. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">linea1</td><td>Texto de la fila 1 </td></tr>
+    <tr><td class="paramname">linea2</td><td>Texto de la fila 2 </td></tr>
+    <tr><td class="paramname">milisegundos</td><td>Duración del mensaje </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00606">606</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="group__tareas.html#ga851578fbf296686ab4df5720315cc236">asyncMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00541">iniciarTarea()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00555">mensajeActivo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01557">atenderMonitoreo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01342">atenderRegistroTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01651">terminarAlarma()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 2 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 3 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaf751ab5ae966a4bb693b7bfc9a345d95" name="gaf751ab5ae966a4bb693b7bfc9a345d95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf751ab5ae966a4bb693b7bfc9a345d95">&#9670;&#160;</a></span>apagarTodo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void apagarTodo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Apaga los LED, el buzzer, el ventilador y el parpadeo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00613">613</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823">asyncParpadeo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00238">LED_APAGADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00233">LED_AZUL</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00231">LED_ROJO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00232">LED_VERDE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00557">parpadeoActivo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 4 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 5 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga267d74c2cf3e5154e48f0ed6118221ad" name="ga267d74c2cf3e5154e48f0ed6118221ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga267d74c2cf3e5154e48f0ed6118221ad">&#9670;&#160;</a></span>empezarParpadeo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void empezarParpadeo </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>led</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>intervalo</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Empieza a parpadear un LED: programa la tarea <a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823" title="Cambiar el LED que parpadea (cada 250 a 500 ms, periódica).">asyncParpadeo</a>. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">led</td><td>Pin del LED </td></tr>
+    <tr><td class="paramname">intervalo</td><td>Tiempo encendido y apagado (ms) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00628">628</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="group__tareas.html#ga36f77ff60c9da1ace41a3e91b60c2823">asyncParpadeo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00628">empezarParpadeo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00541">iniciarTarea()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00558">ledQueParpadea</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00557">parpadeoActivo</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00628">empezarParpadeo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 6 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 7 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga94d6a029db9a8b9f8accd135a138a109" name="ga94d6a029db9a8b9f8accd135a138a109"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga94d6a029db9a8b9f8accd135a138a109">&#9670;&#160;</a></span>ventilador()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ventilador </td>
+          <td>(</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>encendido</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Enciende o apaga el ventilador por el relé. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">encendido</td><td>true para encender </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00674">674</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00242">PIN_RELE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00259">RELE_APAGADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00258">RELE_ENCENDIDO</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01832">finPruebaRele()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 8 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 9 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaf2b2a035c7645cd221b12409b7a81001" name="gaf2b2a035c7645cd221b12409b7a81001"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf2b2a035c7645cd221b12409b7a81001">&#9670;&#160;</a></span>moverServo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void moverServo </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>posicion</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Mueve el servo del clima a una posición y programa soltarlo. </p>
+<p>Lo suelta (detach) <a class="el" href="#ga142f3883b96135c113e08d0cd209904c" title="ms que se espera antes de soltar el servo (detach)">TIEMPO_SOLTAR_SERVO</a> ms después, cuando ya llegó, para que no tiemble ni gaste corriente: lo avisa la tarea <a class="el" href="group__tareas.html#gacd9713151c058d4a57f6ae40c2e40025" title="Soltar el servo después de moverlo (una vez).">asyncServo</a> y lo hace <a class="el" href="group__tareas.html#ga7cac49281a8843dd72c0deb011ed448a" title="Tarea asyncServo: suelta el servo (detach) después de moverlo.">soltarServo()</a>. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">posicion</td><td><a class="el" href="#ga2ae3261ade074646929b30d72f35faff" title="0°: PMV dentro del rango">SERVO_NEUTRO</a>, <a class="el" href="#ga9010c3159e24ee7be0cdbd66e6a75f1a" title="+90°: PMV alto">SERVO_CALOR</a> o <a class="el" href="#ga6ec56b269cf382f0e13d10894f804371" title="-90°: PMV bajo">SERVO_FRIO</a> </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00685">685</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="group__tareas.html#gacd9713151c058d4a57f6ae40c2e40025">asyncServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00541">iniciarTarea()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00243">PIN_SERVO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00570">posicionServo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00567">SERVO_CALOR</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00568">SERVO_FRIO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00279">servomotor</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00571">servoPorSoltar</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00569">TIEMPO_SOLTAR_SERVO</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 10 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 11 --></div>
+</div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="ga417eb0611e4e3879b6e52aa9d3b13faa" name="ga417eb0611e4e3879b6e52aa9d3b13faa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga417eb0611e4e3879b6e52aa9d3b13faa">&#9670;&#160;</a></span>mensajeActivo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool mensajeActivo = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true mientras hay un mensaje temporal en el LCD </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00555">555</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00606">mostrarMensaje()</a>.</p>
+
+</div>
+</div>
+<a id="gaf23bf62893572bcffdfd635ddc902515" name="gaf23bf62893572bcffdfd635ddc902515"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf23bf62893572bcffdfd635ddc902515">&#9670;&#160;</a></span>parpadeoActivo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool parpadeoActivo = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true si hay un LED parpadeando </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00557">557</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01766">cambiarParpadeo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00628">empezarParpadeo()</a>.</p>
+
+</div>
+</div>
+<a id="ga6df6d7c9c785ad7acdf996de216479d6" name="ga6df6d7c9c785ad7acdf996de216479d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6df6d7c9c785ad7acdf996de216479d6">&#9670;&#160;</a></span>ledQueParpadea</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int ledQueParpadea = <a class="el" href="group__config.html#gad29a6f5074a504a10f29a6d86597dfe3">LED_ROJO</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED que parpadea. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00558">558</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01766">cambiarParpadeo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00628">empezarParpadeo()</a>.</p>
+
+</div>
+</div>
+<a id="ga2ae3261ade074646929b30d72f35faff" name="ga2ae3261ade074646929b30d72f35faff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ae3261ade074646929b30d72f35faff">&#9670;&#160;</a></span>SERVO_NEUTRO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SERVO_NEUTRO = 90</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>0°: PMV dentro del rango </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00566">566</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+
+</div>
+</div>
+<a id="ga9010c3159e24ee7be0cdbd66e6a75f1a" name="ga9010c3159e24ee7be0cdbd66e6a75f1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9010c3159e24ee7be0cdbd66e6a75f1a">&#9670;&#160;</a></span>SERVO_CALOR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SERVO_CALOR = 180</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>+90°: PMV alto </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00567">567</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>.</p>
+
+</div>
+</div>
+<a id="ga6ec56b269cf382f0e13d10894f804371" name="ga6ec56b269cf382f0e13d10894f804371"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6ec56b269cf382f0e13d10894f804371">&#9670;&#160;</a></span>SERVO_FRIO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SERVO_FRIO = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>-90°: PMV bajo </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00568">568</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>.</p>
+
+</div>
+</div>
+<a id="ga142f3883b96135c113e08d0cd209904c" name="ga142f3883b96135c113e08d0cd209904c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga142f3883b96135c113e08d0cd209904c">&#9670;&#160;</a></span>TIEMPO_SOLTAR_SERVO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long TIEMPO_SOLTAR_SERVO = 700</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ms que se espera antes de soltar el servo (detach) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00569">569</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>.</p>
+
+</div>
+</div>
+<a id="ga825ccd35dfe8cf0bf3ca2292ef696629" name="ga825ccd35dfe8cf0bf3ca2292ef696629"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga825ccd35dfe8cf0bf3ca2292ef696629">&#9670;&#160;</a></span>posicionServo</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int posicionServo = <a class="el" href="#ga2ae3261ade074646929b30d72f35faff">SERVO_NEUTRO</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Última posición enviada al servo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00570">570</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>.</p>
+
+</div>
+</div>
+<a id="gabc42a6bf3040d98239ba29b7fc37f2af" name="gabc42a6bf3040d98239ba29b7fc37f2af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabc42a6bf3040d98239ba29b7fc37f2af">&#9670;&#160;</a></span>servoPorSoltar</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool servoPorSoltar = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true si hay que soltar el servo pronto </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00571">571</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01823">soltarServo()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado el <span class="timestamp"></span> para Control de acceso y confort termico por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

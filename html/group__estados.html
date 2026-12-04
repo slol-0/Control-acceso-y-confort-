@@ -1,0 +1,833 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Máquina de estados</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico<span id="projectnumber">&#160;8.0</span>
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - Arquitectura Computacional, Universidad del Cauca</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+<script type="application/json" id="doxygen-config">
+{
+  "relPath": "",
+  "generateTreeView": true,
+  "searchEngine": true,
+  "serverBasedSearch": false,
+  "disableIndex": false,
+  "dynamicMenus": true,
+  "fullSidebar": false
+}
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<div id="main-nav-mobile">
+<div class="sm sm-dox"><input id="main-menu-state" type="checkbox"/>
+<label class="main-menu-btn" for="main-menu-state">
+<span class="main-menu-btn-icon"></span> Toggle main menu visibility</label>
+<span id="searchBoxPos1"></span>
+</div>
+</div><!-- main-nav-mobile -->
+<div id="main-nav">
+  <ul class="sm sm-dox" id="main-menu">
+    <li id="searchBoxPos2">
+        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+    </li>
+  </ul>
+</div><!-- main-nav -->
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('group__estados.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Máquina de estados </div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Estados del sistema y cambio entre ellos (ver el diagrama en la página principal).  
+<a href="#details">Más...</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumeraciones</h2></td></tr>
+<tr class="memitem:ga9d4630b1e0c310d9b8c562abd8114c49" id="r_ga9d4630b1e0c310d9b8c562abd8114c49"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> { <br />
+&#160;&#160;<a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2">ESPERANDO_TARJETA</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a71b7b0e9dd871e96acaab7bbb89aecde">ESPERANDO_CLAVE</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49aad90541d9b9b8164c462ce195e615934">BLOQUEADO</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a73f026fdaa2fb5afef6db7de3e16038c">MONITOREO</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a074349c9e60d68fa3f5a29ff3c91194c">ALARMA</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a79a3310658351d899e32218f25be9210">VENTILADOR_ACTIVO</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a2fa0fbd311679af6e132bf0968ec4f7f">SERVO_ACTIVO</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49aa577a6fa08773faaf9a68475490561e9">REGISTRO_TARJETA</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a7285cce90e4029afcad5fbd637d5f21f">REGISTRO_CLAVE</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49aab4a8870a2c08220e74f9d2de694c26b">BORRAR_USUARIO</a>
+, <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a6caa47bfabd9c12c0ce6390a7260b7d4">CAMBIAR_CLAVE</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ga9d4630b1e0c310d9b8c562abd8114c49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estados del sistema.  <a href="#ga9d4630b1e0c310d9b8c562abd8114c49">Más...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:ga0ba228f46234c3612d27226c927ff212" id="r_ga0ba228f46234c3612d27226c927ff212"><td class="memItemLeft">StateMachine&#160;</td><td class="memItemRight"><a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina</a> (<a class="el" href="#gaa6c08117023a57c98687b1b19151cf84">NUM_ESTADOS</a>, <a class="el" href="#gad3d5e895c0adb225aa5c8b23f1c1ce9c">NUM_TRANSICIONES</a>)</td></tr>
+<tr class="memdesc:ga0ba228f46234c3612d27226c927ff212"><td class="mdescLeft">&#160;</td><td class="mdescRight">Máquina de estados (StateMachineLib).  <br /></td></tr>
+<tr class="memitem:gac414a96e8e93b036dd175a0855084e96" id="r_gac414a96e8e93b036dd175a0855084e96"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gac414a96e8e93b036dd175a0855084e96">segundosDeBloqueo</a> ()</td></tr>
+<tr class="memdesc:gac414a96e8e93b036dd175a0855084e96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Segundos que faltan para terminar el bloqueo.  <br /></td></tr>
+<tr class="memitem:ga655638d68a53b02b4bf182698dee5381" id="r_ga655638d68a53b02b4bf182698dee5381"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ga655638d68a53b02b4bf182698dee5381">revisarIntrusion</a> ()</td></tr>
+<tr class="memdesc:ga655638d68a53b02b4bf182698dee5381"><td class="mdescLeft">&#160;</td><td class="mdescRight">Revisa si hubo intrusión: la puerta se abrió sin tarjeta y clave.  <br /></td></tr>
+<tr class="memitem:ga676f3ab9d70c5804f0bddb66d15c6cd3" id="r_ga676f3ab9d70c5804f0bddb66d15c6cd3"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga676f3ab9d70c5804f0bddb66d15c6cd3">dibujarAlarma</a> ()</td></tr>
+<tr class="memdesc:ga676f3ab9d70c5804f0bddb66d15c6cd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Dibuja la pantalla de alarma.  <br /></td></tr>
+<tr class="memitem:gad67c59a56d6b9b65aba7c63eac8d579e" id="r_gad67c59a56d6b9b65aba7c63eac8d579e"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gad67c59a56d6b9b65aba7c63eac8d579e">borrarUsuario</a> (int i)</td></tr>
+<tr class="memdesc:gad67c59a56d6b9b65aba7c63eac8d579e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borra un usuario: corre los siguientes una posición y guarda la EEPROM.  <br /></td></tr>
+<tr class="memitem:gaf23039fbd3d7f8562536deb82c383f7e" id="r_gaf23039fbd3d7f8562536deb82c383f7e"><td class="memItemLeft">String&#160;</td><td class="memItemRight"><a class="el" href="#gaf23039fbd3d7f8562536deb82c383f7e">nombreLibre</a> ()</td></tr>
+<tr class="memdesc:gaf23039fbd3d7f8562536deb82c383f7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Busca un nombre "Usuario N" que no esté en uso.  <br /></td></tr>
+<tr class="memitem:gaa245deec6a8dc3924cf2d6b6378fb3bb" id="r_gaa245deec6a8dc3924cf2d6b6378fb3bb"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#gaa245deec6a8dc3924cf2d6b6378fb3bb">entrarAlEstado</a> (<a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> nuevo)</td></tr>
+<tr class="memdesc:gaa245deec6a8dc3924cf2d6b6378fb3bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acciones que se hacen una sola vez al llegar a un estado.  <br /></td></tr>
+<tr class="memitem:ga930bbbcdbdbc70123576eed4a8026d95" id="r_ga930bbbcdbdbc70123576eed4a8026d95"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga930bbbcdbdbc70123576eed4a8026d95">salirDelEstado</a> (<a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> viejo)</td></tr>
+<tr class="memdesc:ga930bbbcdbdbc70123576eed4a8026d95"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acciones que deshacen lo del estado al salir de él.  <br /></td></tr>
+<tr class="memitem:ga218f0442a8fd2f3026321b6ea132ed99" id="r_ga218f0442a8fd2f3026321b6ea132ed99"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga218f0442a8fd2f3026321b6ea132ed99">entrar</a> (<a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> nuevo)</td></tr>
+<tr class="memdesc:ga218f0442a8fd2f3026321b6ea132ed99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acción de entrada común a todos los estados (la llama la máquina).  <br /></td></tr>
+<tr class="memitem:ga6e0dfc18e75e563feef212c2bcbbe135" id="r_ga6e0dfc18e75e563feef212c2bcbbe135"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga6e0dfc18e75e563feef212c2bcbbe135">configurarMaquina</a> ()</td></tr>
+<tr class="memdesc:ga6e0dfc18e75e563feef212c2bcbbe135"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registra en <a class="el" href="#ga0ba228f46234c3612d27226c927ff212" title="Máquina de estados (StateMachineLib).">maquina</a> las transiciones y las acciones de entrada y salida.  <br /></td></tr>
+<tr class="memitem:ga936a3d57997e1fe65903ba9917462c94" id="r_ga936a3d57997e1fe65903ba9917462c94"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ga936a3d57997e1fe65903ba9917462c94">cambiarEstado</a> (<a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> nuevo)</td></tr>
+<tr class="memdesc:ga936a3d57997e1fe65903ba9917462c94"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambia de estado a través de la máquina de estados.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ga1152c324c35402f12adc06b09a2769cc" id="r_ga1152c324c35402f12adc06b09a2769cc"><td class="memItemLeft"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a>&#160;</td><td class="memItemRight"><a class="el" href="#ga1152c324c35402f12adc06b09a2769cc">estado</a> = <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2">ESPERANDO_TARJETA</a></td></tr>
+<tr class="memdesc:ga1152c324c35402f12adc06b09a2769cc"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> actual.  <br /></td></tr>
+<tr class="memitem:gaa6c08117023a57c98687b1b19151cf84" id="r_gaa6c08117023a57c98687b1b19151cf84"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gaa6c08117023a57c98687b1b19151cf84">NUM_ESTADOS</a> = 11</td></tr>
+<tr class="memdesc:gaa6c08117023a57c98687b1b19151cf84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cantidad de estados de <a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a>.  <br /></td></tr>
+<tr class="memitem:gad3d5e895c0adb225aa5c8b23f1c1ce9c" id="r_gad3d5e895c0adb225aa5c8b23f1c1ce9c"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#gad3d5e895c0adb225aa5c8b23f1c1ce9c">NUM_TRANSICIONES</a> = 27</td></tr>
+<tr class="memdesc:gad3d5e895c0adb225aa5c8b23f1c1ce9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Transiciones registradas en <a class="el" href="#ga6e0dfc18e75e563feef212c2bcbbe135" title="Registra en maquina las transiciones y las acciones de entrada y salida.">configurarMaquina()</a>.  <br /></td></tr>
+<tr class="memitem:ga5305af9c7c19744e30022e3cb37e74b8" id="r_ga5305af9c7c19744e30022e3cb37e74b8"><td class="memItemLeft">const int&#160;</td><td class="memItemRight"><a class="el" href="#ga5305af9c7c19744e30022e3cb37e74b8">SIN_PEDIDO</a> = -1</td></tr>
+<tr class="memdesc:ga5305af9c7c19744e30022e3cb37e74b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Valor de <a class="el" href="#gad9b9a4ff92b73e0fcc9b83c15c64ffea" title="Estado al que cambiarEstado() pide ir; lo leen las condiciones de las transiciones.">estadoPedido</a> cuando no se pide ningún cambio.  <br /></td></tr>
+<tr class="memitem:gad9b9a4ff92b73e0fcc9b83c15c64ffea" id="r_gad9b9a4ff92b73e0fcc9b83c15c64ffea"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#gad9b9a4ff92b73e0fcc9b83c15c64ffea">estadoPedido</a> = <a class="el" href="#ga5305af9c7c19744e30022e3cb37e74b8">SIN_PEDIDO</a></td></tr>
+<tr class="memdesc:gad9b9a4ff92b73e0fcc9b83c15c64ffea"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> al que <a class="el" href="#ga936a3d57997e1fe65903ba9917462c94" title="Cambia de estado a través de la máquina de estados.">cambiarEstado()</a> pide ir; lo leen las condiciones de las transiciones.  <br /></td></tr>
+<tr class="memitem:ga279f83a40c9eda1c6052441cab3ad104" id="r_ga279f83a40c9eda1c6052441cab3ad104"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#ga279f83a40c9eda1c6052441cab3ad104">TIEMPO_ENTRE_LECTURAS</a> = 1000</td></tr>
+<tr class="memdesc:ga279f83a40c9eda1c6052441cab3ad104"><td class="mdescLeft">&#160;</td><td class="mdescRight">PMV cada 1 s (DHT11 cada 2 s).  <br /></td></tr>
+<tr class="memitem:gac8af80815307a051bce19e5dfcc8224c" id="r_gac8af80815307a051bce19e5dfcc8224c"><td class="memItemLeft">const unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#gac8af80815307a051bce19e5dfcc8224c">TIEMPO_BLOQUEO</a> = 30000</td></tr>
+<tr class="memdesc:gac8af80815307a051bce19e5dfcc8224c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Duración del bloqueo (ms).  <br /></td></tr>
+<tr class="memitem:ga4145b6944ae91ba755b8302a38d0f585" id="r_ga4145b6944ae91ba755b8302a38d0f585"><td class="memItemLeft">unsigned long&#160;</td><td class="memItemRight"><a class="el" href="#ga4145b6944ae91ba755b8302a38d0f585">momentoEntradaEstado</a> = 0</td></tr>
+<tr class="memdesc:ga4145b6944ae91ba755b8302a38d0f585"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuándo se entró al estado actual.  <br /></td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Estados del sistema y cambio entre ellos (ver el diagrama en la página principal). </p>
+</div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Documentación de enumeraciones</h2>
+<a id="ga9d4630b1e0c310d9b8c562abd8114c49" name="ga9d4630b1e0c310d9b8c562abd8114c49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9d4630b1e0c310d9b8c562abd8114c49">&#9670;&#160;</a></span>Estado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Estados del sistema. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Valores de enumeraciones</th></tr><tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2" name="gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2"></a>ESPERANDO_TARJETA&#160;</td><td class="fielddoc"><p>Espera una tarjeta RFID. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a71b7b0e9dd871e96acaab7bbb89aecde" name="gga9d4630b1e0c310d9b8c562abd8114c49a71b7b0e9dd871e96acaab7bbb89aecde"></a>ESPERANDO_CLAVE&#160;</td><td class="fielddoc"><p>Pide la clave del usuario. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49aad90541d9b9b8164c462ce195e615934" name="gga9d4630b1e0c310d9b8c562abd8114c49aad90541d9b9b8164c462ce195e615934"></a>BLOQUEADO&#160;</td><td class="fielddoc"><p>Bloqueo de 30 s por 3 claves incorrectas. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a73f026fdaa2fb5afef6db7de3e16038c" name="gga9d4630b1e0c310d9b8c562abd8114c49a73f026fdaa2fb5afef6db7de3e16038c"></a>MONITOREO&#160;</td><td class="fielddoc"><p>Sesión iniciada: mide y decide si climatizar. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a074349c9e60d68fa3f5a29ff3c91194c" name="gga9d4630b1e0c310d9b8c562abd8114c49a074349c9e60d68fa3f5a29ff3c91194c"></a>ALARMA&#160;</td><td class="fielddoc"><p>Intrusión o temperatura alta. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a79a3310658351d899e32218f25be9210" name="gga9d4630b1e0c310d9b8c562abd8114c49a79a3310658351d899e32218f25be9210"></a>VENTILADOR_ACTIVO&#160;</td><td class="fielddoc"><p>Ventilador encendido (PMV alto). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a2fa0fbd311679af6e132bf0968ec4f7f" name="gga9d4630b1e0c310d9b8c562abd8114c49a2fa0fbd311679af6e132bf0968ec4f7f"></a>SERVO_ACTIVO&#160;</td><td class="fielddoc"><p>Compuerta abierta (PMV bajo). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49aa577a6fa08773faaf9a68475490561e9" name="gga9d4630b1e0c310d9b8c562abd8114c49aa577a6fa08773faaf9a68475490561e9"></a>REGISTRO_TARJETA&#160;</td><td class="fielddoc"><p>Espera la tarjeta nueva (administrador). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a7285cce90e4029afcad5fbd637d5f21f" name="gga9d4630b1e0c310d9b8c562abd8114c49a7285cce90e4029afcad5fbd637d5f21f"></a>REGISTRO_CLAVE&#160;</td><td class="fielddoc"><p>Pide la clave de 4 dígitos del usuario nuevo. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49aab4a8870a2c08220e74f9d2de694c26b" name="gga9d4630b1e0c310d9b8c562abd8114c49aab4a8870a2c08220e74f9d2de694c26b"></a>BORRAR_USUARIO&#160;</td><td class="fielddoc"><p>(Administrador) elige un usuario y lo borra </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga9d4630b1e0c310d9b8c562abd8114c49a6caa47bfabd9c12c0ce6390a7260b7d4" name="gga9d4630b1e0c310d9b8c562abd8114c49a6caa47bfabd9c12c0ce6390a7260b7d4"></a>CAMBIAR_CLAVE&#160;</td><td class="fielddoc"><p>(Administrador) elige un usuario y le cambia la clave </p>
+</td></tr>
+</table>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00404">404</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="ga0ba228f46234c3612d27226c927ff212" name="ga0ba228f46234c3612d27226c927ff212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0ba228f46234c3612d27226c927ff212">&#9670;&#160;</a></span>maquina()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">StateMachine maquina </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#gaa6c08117023a57c98687b1b19151cf84">NUM_ESTADOS</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#gad3d5e895c0adb225aa5c8b23f1c1ce9c">NUM_TRANSICIONES</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Máquina de estados (StateMachineLib). </p>
+
+<p class="reference">Hace referencia a <a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00420">NUM_ESTADOS</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00421">NUM_TRANSICIONES</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00995">configurarMaquina()</a>, <a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 0 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 1 --></div>
+</div>
+
+</div>
+</div>
+<a id="gac414a96e8e93b036dd175a0855084e96" name="gac414a96e8e93b036dd175a0855084e96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac414a96e8e93b036dd175a0855084e96">&#9670;&#160;</a></span>segundosDeBloqueo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int segundosDeBloqueo </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Segundos que faltan para terminar el bloqueo. </p>
+<dl class="section return"><dt>Devuelve</dt><dd>Segundos, redondeados hacia arriba (0 si ya terminó) </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01517">1517</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00356">momentoInicioBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01517">segundosDeBloqueo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00428">TIEMPO_BLOQUEO</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01517">segundosDeBloqueo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01651">terminarAlarma()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 2 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 3 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga655638d68a53b02b4bf182698dee5381" name="ga655638d68a53b02b4bf182698dee5381"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga655638d68a53b02b4bf182698dee5381">&#9670;&#160;</a></span>revisarIntrusion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool revisarIntrusion </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Revisa si hubo intrusión: la puerta se abrió sin tarjeta y clave. </p>
+<p>Se llama en ESPERANDO_TARJETA, ESPERANDO_CLAVE y BLOQUEADO. </p><dl class="section return"><dt>Devuelve</dt><dd>true si activó la ALARMA por intrusión </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01504">1504</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00409">ALARMA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00357">alarmaDuranteBloqueo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00407">BLOQUEADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00418">estado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00353">motivoAlarma</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00476">puertaSeAbrio</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00263">USAR_SENSOR_PUERTA</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 4 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 5 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga676f3ab9d70c5804f0bddb66d15c6cd3" name="ga676f3ab9d70c5804f0bddb66d15c6cd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga676f3ab9d70c5804f0bddb66d15c6cd3">&#9670;&#160;</a></span>dibujarAlarma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void dibujarAlarma </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Dibuja la pantalla de alarma. </p>
+<ul>
+<li>Intrusión: "ALR INTRUSION 3s" / "# para salir" (o "Cierre la puerta").</li>
+<li>Temperatura: "ALR TEMP ALTA" / "# para salir". </li>
+</ul>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01634">1634</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01634">dibujarAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00353">motivoAlarma</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00657">puertaEstaAbierta()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01622">segundosDeAlarma()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01670">atenderAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01634">dibujarAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 6 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 7 --></div>
+</div>
+
+</div>
+</div>
+<a id="gad67c59a56d6b9b65aba7c63eac8d579e" name="gad67c59a56d6b9b65aba7c63eac8d579e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad67c59a56d6b9b65aba7c63eac8d579e">&#9670;&#160;</a></span>borrarUsuario()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void borrarUsuario </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>i</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Borra un usuario: corre los siguientes una posición y guarda la EEPROM. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">i</td><td>Posición del usuario (nunca 0, el administrador) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01196">1196</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01196">borrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01115">direccionUsuario()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01196">borrarUsuario()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 8 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 9 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaf23039fbd3d7f8562536deb82c383f7e" name="gaf23039fbd3d7f8562536deb82c383f7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf23039fbd3d7f8562536deb82c383f7e">&#9670;&#160;</a></span>nombreLibre()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">String nombreLibre </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Busca un nombre "Usuario N" que no esté en uso. </p>
+<dl class="section return"><dt>Devuelve</dt><dd>Nombre libre, desde "Usuario 2" </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01211">1211</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01211">nombreLibre()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01177">guardarUsuarioNuevo()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01211">nombreLibre()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 10 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 11 --></div>
+</div>
+
+</div>
+</div>
+<a id="gaa245deec6a8dc3924cf2d6b6378fb3bb" name="gaa245deec6a8dc3924cf2d6b6378fb3bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa245deec6a8dc3924cf2d6b6378fb3bb">&#9670;&#160;</a></span>entrarAlEstado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void entrarAlEstado </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a></td>          <td class="paramname"><span class="paramname"><em>nuevo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Acciones que se hacen una sola vez al llegar a un estado. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nuevo</td><td><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> al que se entra </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00873">873</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00409">ALARMA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00613">apagarTodo()</a>, <a class="el" href="group__tareas.html#ga4b18bf3bcbfaef0da0ce8a86a9fae129">asyncSensores()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00407">BLOQUEADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00414">BORRAR_USUARIO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00415">CAMBIAR_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00348">cantidadUsuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00351">claveEscrita</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01634">dibujarAlarma()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00628">empezarParpadeo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00406">ESPERANDO_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00385">hayLecturaNueva</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00541">iniciarTarea()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00233">LED_AZUL</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00231">LED_ROJO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00358">momentoUltimoSegundo</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00591">mostrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00360">numeroEscrito</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00413">REGISTRO_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00412">REGISTRO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01517">segundosDeBloqueo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00411">SERVO_ACTIVO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00567">SERVO_CALOR</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00568">SERVO_FRIO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00427">TIEMPO_ENTRE_LECTURAS</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00355">ultimoSegundoAlarma</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00350">usuarioActual</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00361">usuarioElegido</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00347">usuarios</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00410">VENTILADOR_ACTIVO</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00982">entrar()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 12 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 13 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga930bbbcdbdbc70123576eed4a8026d95" name="ga930bbbcdbdbc70123576eed4a8026d95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga930bbbcdbdbc70123576eed4a8026d95">&#9670;&#160;</a></span>salirDelEstado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void salirDelEstado </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a></td>          <td class="paramname"><span class="paramname"><em>viejo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Acciones que deshacen lo del estado al salir de él. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">viejo</td><td><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> del que se sale </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00953">953</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00409">ALARMA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00384">lecturasCalientes</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00685">moverServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00240">PIN_BUZZER</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00411">SERVO_ACTIVO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00566">SERVO_NEUTRO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00674">ventilador()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00410">VENTILADOR_ACTIVO</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00995">configurarMaquina()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 14 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 15 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga218f0442a8fd2f3026321b6ea132ed99" name="ga218f0442a8fd2f3026321b6ea132ed99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga218f0442a8fd2f3026321b6ea132ed99">&#9670;&#160;</a></span>entrar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void entrar </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a></td>          <td class="paramname"><span class="paramname"><em>nuevo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Acción de entrada común a todos los estados (la llama la máquina). </p>
+<p>Guarda el estado, borra <a class="el" href="group__tareas.html#ga70aaf239edcb1d592f22b95d81d84c0d" title="La ISR lo pone en true cuando la puerta se abre.">puertaSeAbrio</a> para que solo cuente lo que pase en el estado nuevo, guarda el momento de entrada y llama a <a class="el" href="#gaa245deec6a8dc3924cf2d6b6378fb3bb" title="Acciones que se hacen una sola vez al llegar a un estado.">entrarAlEstado()</a>. </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nuevo</td><td><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> al que se entra </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00982">982</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00982">entrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00418">estado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00432">momentoEntradaEstado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00476">puertaSeAbrio</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00527">tiempoMs()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00995">configurarMaquina()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00982">entrar()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 16 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 17 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga6e0dfc18e75e563feef212c2bcbbe135" name="ga6e0dfc18e75e563feef212c2bcbbe135"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6e0dfc18e75e563feef212c2bcbbe135">&#9670;&#160;</a></span>configurarMaquina()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void configurarMaquina </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Registra en <a class="el" href="#ga0ba228f46234c3612d27226c927ff212" title="Máquina de estados (StateMachineLib).">maquina</a> las transiciones y las acciones de entrada y salida. </p>
+<p>Cada transición se cumple cuando <a class="el" href="#ga936a3d57997e1fe65903ba9917462c94" title="Cambia de estado a través de la máquina de estados.">cambiarEstado()</a> pide su estado de llegada (<a class="el" href="#gad9b9a4ff92b73e0fcc9b83c15c64ffea" title="Estado al que cambiarEstado() pide ir; lo leen las condiciones de las transiciones.">estadoPedido</a>). Las transiciones son las del diagrama de la página principal. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00995">995</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l00409">ALARMA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00407">BLOQUEADO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00414">BORRAR_USUARIO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00415">CAMBIAR_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00995">configurarMaquina()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00982">entrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00406">ESPERANDO_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00405">ESPERANDO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00425">estadoPedido</a>, <a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00408">MONITOREO</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00413">REGISTRO_CLAVE</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00412">REGISTRO_TARJETA</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00953">salirDelEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00411">SERVO_ACTIVO</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00410">VENTILADOR_ACTIVO</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00995">configurarMaquina()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01885">setup()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 18 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 19 --></div>
+</div>
+
+</div>
+</div>
+<a id="ga936a3d57997e1fe65903ba9917462c94" name="ga936a3d57997e1fe65903ba9917462c94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga936a3d57997e1fe65903ba9917462c94">&#9670;&#160;</a></span>cambiarEstado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void cambiarEstado </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a></td>          <td class="paramname"><span class="paramname"><em>nuevo</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cambia de estado a través de la máquina de estados. </p>
+<p>Pide el estado nuevo (<a class="el" href="#gad9b9a4ff92b73e0fcc9b83c15c64ffea" title="Estado al que cambiarEstado() pide ir; lo leen las condiciones de las transiciones.">estadoPedido</a>) y llama a maquina.Update(): la librería busca la transición que sale del estado actual, ejecuta la acción de salida (<a class="el" href="#ga930bbbcdbdbc70123576eed4a8026d95" title="Acciones que deshacen lo del estado al salir de él.">salirDelEstado()</a>) y la de entrada (<a class="el" href="#ga218f0442a8fd2f3026321b6ea132ed99" title="Acción de entrada común a todos los estados (la llama la máquina).">entrar()</a>). </p><dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">nuevo</td><td><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> al que se pasa </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l01059">1059</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00418">estado</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00425">estadoPedido</a>, <a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00424">SIN_PEDIDO</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01417">atenderBorrarUsuario()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01456">atenderCambiarClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01291">atenderEsperandoClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01260">atenderEsperandoTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01557">atenderMonitoreo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01369">atenderRegistroClave()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01342">atenderRegistroTarjeta()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01735">atenderServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01705">atenderVentilador()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01651">terminarAlarma()</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 20 --></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><!-- SVG 21 --></div>
+</div>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="ga1152c324c35402f12adc06b09a2769cc" name="ga1152c324c35402f12adc06b09a2769cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1152c324c35402f12adc06b09a2769cc">&#9670;&#160;</a></span>estado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49">Estado</a> estado = <a class="el" href="#gga9d4630b1e0c310d9b8c562abd8114c49a51204ca9f4c28de62a50314058ee92b2">ESPERANDO_TARJETA</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> actual. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00418">418</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01766">cambiarParpadeo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00982">entrar()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01787">finMensaje()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01832">finPruebaRele()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00762">leerSensores()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01940">loop()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01504">revisarIntrusion()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01843">tareaSensores()</a>.</p>
+
+</div>
+</div>
+<a id="gaa6c08117023a57c98687b1b19151cf84" name="gaa6c08117023a57c98687b1b19151cf84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa6c08117023a57c98687b1b19151cf84">&#9670;&#160;</a></span>NUM_ESTADOS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int NUM_ESTADOS = 11</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cantidad de estados de <a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a>. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00420">420</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina()</a>.</p>
+
+</div>
+</div>
+<a id="gad3d5e895c0adb225aa5c8b23f1c1ce9c" name="gad3d5e895c0adb225aa5c8b23f1c1ce9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad3d5e895c0adb225aa5c8b23f1c1ce9c">&#9670;&#160;</a></span>NUM_TRANSICIONES</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int NUM_TRANSICIONES = 27</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Transiciones registradas en <a class="el" href="#ga6e0dfc18e75e563feef212c2bcbbe135" title="Registra en maquina las transiciones y las acciones de entrada y salida.">configurarMaquina()</a>. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00421">421</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="#ga0ba228f46234c3612d27226c927ff212">maquina()</a>.</p>
+
+</div>
+</div>
+<a id="ga5305af9c7c19744e30022e3cb37e74b8" name="ga5305af9c7c19744e30022e3cb37e74b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5305af9c7c19744e30022e3cb37e74b8">&#9670;&#160;</a></span>SIN_PEDIDO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int SIN_PEDIDO = -1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Valor de <a class="el" href="#gad9b9a4ff92b73e0fcc9b83c15c64ffea" title="Estado al que cambiarEstado() pide ir; lo leen las condiciones de las transiciones.">estadoPedido</a> cuando no se pide ningún cambio. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00424">424</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a>.</p>
+
+</div>
+</div>
+<a id="gad9b9a4ff92b73e0fcc9b83c15c64ffea" name="gad9b9a4ff92b73e0fcc9b83c15c64ffea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad9b9a4ff92b73e0fcc9b83c15c64ffea">&#9670;&#160;</a></span>estadoPedido</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int estadoPedido = <a class="el" href="#ga5305af9c7c19744e30022e3cb37e74b8">SIN_PEDIDO</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><a class="el" href="#ga9d4630b1e0c310d9b8c562abd8114c49" title="Estados del sistema.">Estado</a> al que <a class="el" href="#ga936a3d57997e1fe65903ba9917462c94" title="Cambia de estado a través de la máquina de estados.">cambiarEstado()</a> pide ir; lo leen las condiciones de las transiciones. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00425">425</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01059">cambiarEstado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l00995">configurarMaquina()</a>.</p>
+
+</div>
+</div>
+<a id="ga279f83a40c9eda1c6052441cab3ad104" name="ga279f83a40c9eda1c6052441cab3ad104"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga279f83a40c9eda1c6052441cab3ad104">&#9670;&#160;</a></span>TIEMPO_ENTRE_LECTURAS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long TIEMPO_ENTRE_LECTURAS = 1000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>PMV cada 1 s (DHT11 cada 2 s). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00427">427</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l00873">entrarAlEstado()</a>.</p>
+
+</div>
+</div>
+<a id="gac8af80815307a051bce19e5dfcc8224c" name="gac8af80815307a051bce19e5dfcc8224c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac8af80815307a051bce19e5dfcc8224c">&#9670;&#160;</a></span>TIEMPO_BLOQUEO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long TIEMPO_BLOQUEO = 30000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Duración del bloqueo (ms). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00428">428</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01528">atenderBloqueado()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01517">segundosDeBloqueo()</a>.</p>
+
+</div>
+</div>
+<a id="ga4145b6944ae91ba755b8302a38d0f585" name="ga4145b6944ae91ba755b8302a38d0f585"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4145b6944ae91ba755b8302a38d0f585">&#9670;&#160;</a></span>momentoEntradaEstado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long momentoEntradaEstado = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cuándo se entró al estado actual. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="confort__termico_final_8ino_source.html#l00432">432</a> del archivo <a class="el" href="confort__termico_final_8ino_source.html">confort_termicoFinal.ino</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="confort__termico_final_8ino_source.html#l01735">atenderServo()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l01705">atenderVentilador()</a>, <a class="el" href="confort__termico_final_8ino_source.html#l00982">entrar()</a> y <a class="el" href="confort__termico_final_8ino_source.html#l01622">segundosDeAlarma()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="footer">Generado el <span class="timestamp"></span> para Control de acceso y confort termico por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

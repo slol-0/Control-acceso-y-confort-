@@ -1,0 +1,14 @@
+
+digraph Flujo {
+  rankdir=TB; node [shape=box, style=rounded, fontname=Helvetica, fontsize=10];
+  setup [label="setup()\npines, Serial, SPI, RFID, LCD, EEPROM,\nservo a 0°, calibración Hall,\nconfigurarTimer1(), configurarMaquina(),\nprueba del relé"];
+  isr [shape=box, style="rounded,filled", fillcolor="#f8cecc", label="ISR TIMER1_COMPB_vect (cada 1 ms)\nticksMs++ (reloj del sistema),\nlee el sensor Hall con antirrebote"];
+  tareas [label="atenderTareas()\nUpdate() de cada AsyncTask:\nsensores, parpadeo, mensaje, servo, relé"];
+  msg [shape=diamond, label="¿mensaje\nen pantalla?"];
+  estado [label="switch (estado)\natender...() del estado actual\ncambiarEstado() -> maquina.Update()"];
+  setup -> tareas -> msg;
+  isr -> estado [style=dashed, label="tiempoMs(), puerta"];
+  msg -> tareas [label="sí"];
+  msg -> estado [label="no"];
+  estado -> tareas [label="siguiente vuelta de loop()"];
+}
